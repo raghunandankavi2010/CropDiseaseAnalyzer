@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<p><a href="/portal">&larr; Queue</a></p>
+<div class="grid">
+  <div><img class="photo" src="/portal/images/{{ case.id }}" alt="Leaf photo from the farmer"></div>
+  <div>
+    <div class="card">
+      <h2 style="margin-top:0">What the phone thought</h2>
+      {% for p in case.top %}
+        <div style="margin:8px 0">
+          <div style="display:flex;justify-content:space-between"><span>{{ p.label }}</span><span>{{ '%.0f' % (p.confidence * 100) }}%</span></div>
+          <div class="bar"><span style="width:{{ (p.confidence * 100)|round }}%"></span></div>
+        </div>
+      {% endfor %}
+      <p class="muted">Model {{ case.model_version }} · app {{ case.app_version }} · language {{ case.lang }} · taken {{ case.captured_at.strftime('%d %b %Y %H:%M') }}</p>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h2 style="margin-top:0">Your answer</h2>
+      <form method="post" action="/portal/cases/{{ case.id }}">
+        <label for="label">Diagnosis</label>
+        <select id="label" name="label" required>
+          <option value="" disabled {{ 'selected' if not case.expert_label }}>Choose…</option>
+          {% for l in labels %}<option value="{{ l }}" {{ 'selected' if l == case.expert_label }}>{{ l.replace('_', ' ') }}</option>{% endfor %}
+        </select>
+        <label for="note">Note for the farmer (shown in the app, keep it short and simple)</label>
+        <textarea id="note" name="note" rows="4" maxlength="2000">{{ case.expert_note or '' }}</textarea>
+        <label style="font-weight:400"><input type="checkbox" name="use_for_training" value="true" {{ 'checked' if case.use_for_training or case.status == 'new' }}> Use this photo to retrain the model</label>
+        <p><button type="submit">Send to farmer &amp; next</button></p>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

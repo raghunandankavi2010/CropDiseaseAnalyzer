@@ -1,0 +1,29 @@
+# Local stack: API on http://localhost:8000 (portal at /portal) + Postgres.
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: croptriage
+      POSTGRES_PASSWORD: croptriage
+      POSTGRES_DB: croptriage
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U croptriage"]
+      interval: 3s
+      retries: 20
+  api:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://croptriage:croptriage@db:5432/croptriage
+      STORAGE_BACKEND: disk
+      STORAGE_DIR: /srv/data/files
+      SECRET_KEY: ${SECRET_KEY:-local-dev-secret-change-me}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@example.org}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-change-me-please}
+    volumes: [files:/srv/data/files]
+    depends_on:
+      db: {condition: service_healthy}
+volumes:
+  pgdata:
+  files:

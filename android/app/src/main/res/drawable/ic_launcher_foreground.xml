@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A leaf with a magnifier: "check the leaf". -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M30,74 C30,48 48,32 76,30 C76,58 60,76 34,76 Z" />
+    <path android:strokeColor="#2E6B30" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M32,74 C46,60 58,48 70,36" />
+    <path android:strokeColor="#2E6B30" android:strokeWidth="2.5" android:strokeLineCap="round"
+        android:pathData="M46,60 L46,48 M54,52 L56,42 M46,60 L58,60 M54,52 L64,54" />
+    <path android:fillColor="#00000000" android:strokeColor="#F7DFB8" android:strokeWidth="4"
+        android:pathData="M66,66 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path android:strokeColor="#F7DFB8" android:strokeWidth="5" android:strokeLineCap="round"
+        android:pathData="M73,73 L80,80" />
+</vector>

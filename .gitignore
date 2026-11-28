@@ -1,0 +1,18 @@
+# Android
+**/.gradle/
+**/.kotlin/
+android/**/build/
+android/local.properties
+android/.idea/
+*.iml
+# Python
+__pycache__/
+*.pyc
+.venv/
+backend/data/
+.pytest_cache/
+# Secrets
+.env
+*.jks
+kb/kb.json
+*.log

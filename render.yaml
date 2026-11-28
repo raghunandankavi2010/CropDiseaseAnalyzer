@@ -1,0 +1,27 @@
+# Render Blueprint: free web service + free Postgres. In Render: New > Blueprint > pick this repo.
+# Free tier notes: the service sleeps after ~15 min idle (first request then takes ~1 min), the disk is
+# wiped on restart (so STORAGE_BACKEND=db keeps photos and models in Postgres), and Render's free
+# Postgres expires after 30 days (use Neon's free Postgres instead for a long-lived demo: set DATABASE_URL).
+services:
+  - type: web
+    name: croptriage-api
+    runtime: docker
+    rootDir: backend
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase: {name: croptriage-db, property: connectionString}
+      - key: STORAGE_BACKEND
+        value: db
+      - key: SECURE_COOKIES
+        value: "1"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+databases:
+  - name: croptriage-db
+    plan: free

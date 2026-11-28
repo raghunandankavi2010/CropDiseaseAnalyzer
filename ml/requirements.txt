@@ -1,0 +1,10 @@
+tensorflow-cpu>=2.16,<3
+tensorflow-datasets>=4.9
+numpy
+pillow
+scikit-learn
+matplotlib
+jupyter
+importlib_resources
+scipy
+ai-edge-litert

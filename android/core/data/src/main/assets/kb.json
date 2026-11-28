@@ -1,0 +1,1064 @@
+{
+ "version": "2026.11.28-1",
+ "cards": [
+  {
+   "classId": "tomato_early_blight",
+   "crop": "tomato",
+   "lang": "en",
+   "title": "Early blight",
+   "summary": "A fungal disease (Alternaria) that starts on older, lower leaves and spreads up the plant in warm, wet weather.",
+   "symptoms": [
+    "Small black spots on older leaves that grow into rings like a target (bull's eye).",
+    "Yellowing around the spots; badly hit leaves dry and fall.",
+    "Similar dark spots with rings on stems and on fruit near the stalk."
+   ],
+   "cultural": [
+    "Remove and destroy the lowest spotted leaves.",
+    "Pull out weeds and stray tomato plants around the field.",
+    "Do not plant tomato next to an older tomato or potato crop.",
+    "Next season, move the nursery to a new place and use a tolerant variety."
+   ],
+   "organic": [],
+   "chemical": [
+    {
+     "product": "Mancozeb 75% WG",
+     "dose": "400 g in 200 l of water per acre (about 2 g per litre)",
+     "interval": "",
+     "notes": "Harvest at least 10 days after the last mancozeb spray."
+    },
+    {
+     "product": "Azoxystrobin 23% SC",
+     "dose": "200 ml in 200 l of water per acre (about 1 ml per litre)",
+     "interval": "",
+     "notes": ""
+    },
+    {
+     "product": "Copper oxychloride 50% WP",
+     "dose": "1000 g in 300-400 l of water per acre (about 2.5-3.3 g per litre)",
+     "interval": "",
+     "notes": ""
+    }
+   ],
+   "safety": [
+    "Wear gloves, a mask and full sleeves while mixing and spraying.",
+    "Spray in the cool morning or evening, never against the wind.",
+    "Do not mix two products unless both labels allow it.",
+    "Keep children and animals away; wash hands and clothes after spraying."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_early_blight",
+   "crop": "tomato",
+   "lang": "kn",
+   "title": "ಮುಂಚಿನ ಅಂಗಮಾರಿ (ಅರ್ಲಿ ಬ್ಲೈಟ್)",
+   "summary": "ಬೆಚ್ಚಗಿನ, ತೇವದ ವಾತಾವರಣದಲ್ಲಿ ಕೆಳಗಿನ ಹಳೆಯ ಎಲೆಗಳಿಂದ ಆರಂಭವಾಗಿ ಮೇಲಕ್ಕೆ ಹರಡುವ ಶಿಲೀಂಧ್ರ ರೋಗ (ಆಲ್ಟರ್ನೇರಿಯಾ).",
+   "symptoms": [
+    "ಹಳೆಯ ಎಲೆಗಳ ಮೇಲೆ ಸಣ್ಣ ಕಪ್ಪು ಚುಕ್ಕೆಗಳು, ಗುರಿಯಂತೆ ಉಂಗುರಗಳಾಗಿ ದೊಡ್ಡದಾಗುತ್ತವೆ.",
+    "ಚುಕ್ಕೆಗಳ ಸುತ್ತ ಹಳದಿ; ಹೆಚ್ಚು ಬಾಧಿತ ಎಲೆಗಳು ಒಣಗಿ ಉದುರುತ್ತವೆ.",
+    "ಕಾಂಡದ ಮೇಲೆ ಮತ್ತು ತೊಟ್ಟಿನ ಬಳಿ ಹಣ್ಣಿನ ಮೇಲೆ ಉಂಗುರವಿರುವ ಕಪ್ಪು ಚುಕ್ಕೆಗಳು."
+   ],
+   "cultural": [
+    "ಚುಕ್ಕೆಯಿರುವ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ತೆಗೆದು ನಾಶಮಾಡಿ.",
+    "ಹೊಲದ ಸುತ್ತಲಿನ ಕಳೆಗಳು ಮತ್ತು ತಾನಾಗಿ ಬೆಳೆದ ಟೊಮೆಟೊ ಗಿಡಗಳನ್ನು ಕಿತ್ತುಹಾಕಿ.",
+    "ಹಳೆಯ ಟೊಮೆಟೊ ಅಥವಾ ಆಲೂಗಡ್ಡೆ ಬೆಳೆಯ ಪಕ್ಕದಲ್ಲಿ ಟೊಮೆಟೊ ನಾಟಿ ಮಾಡಬೇಡಿ.",
+    "ಮುಂದಿನ ಹಂಗಾಮಿನಲ್ಲಿ ಸಸಿಮಡಿಯ ಸ್ಥಳ ಬದಲಿಸಿ ಮತ್ತು ಸಹಿಷ್ಣು ತಳಿ ಬಳಸಿ."
+   ],
+   "organic": [],
+   "chemical": [
+    {
+     "product": "Mancozeb 75% WG",
+     "dose": "400 g in 200 l of water per acre (about 2 g per litre)",
+     "interval": "",
+     "notes": "ಕೊನೆಯ ಮ್ಯಾಂಕೋಜೆಬ್ ಸಿಂಪಡಣೆಯ ನಂತರ ಕನಿಷ್ಠ 10 ದಿನ ಕಳೆದು ಕೊಯ್ಲು ಮಾಡಿ."
+    },
+    {
+     "product": "Azoxystrobin 23% SC",
+     "dose": "200 ml in 200 l of water per acre (about 1 ml per litre)",
+     "interval": "",
+     "notes": ""
+    },
+    {
+     "product": "Copper oxychloride 50% WP",
+     "dose": "1000 g in 300-400 l of water per acre (about 2.5-3.3 g per litre)",
+     "interval": "",
+     "notes": ""
+    }
+   ],
+   "safety": [
+    "ಔಷಧಿ ಬೆರೆಸುವಾಗ ಮತ್ತು ಸಿಂಪಡಿಸುವಾಗ ಕೈಗವಸು, ಮುಖಗವಸು ಮತ್ತು ಪೂರ್ಣ ತೋಳಿನ ಬಟ್ಟೆ ಧರಿಸಿ.",
+    "ತಂಪಾದ ಬೆಳಿಗ್ಗೆ ಅಥವಾ ಸಂಜೆ ಸಿಂಪಡಿಸಿ; ಗಾಳಿಗೆ ವಿರುದ್ಧವಾಗಿ ಎಂದಿಗೂ ಸಿಂಪಡಿಸಬೇಡಿ.",
+    "ಎರಡೂ ಲೇಬಲ್‌ಗಳು ಅನುಮತಿಸದ ಹೊರತು ಎರಡು ಔಷಧಿಗಳನ್ನು ಬೆರೆಸಬೇಡಿ.",
+    "ಮಕ್ಕಳು ಮತ್ತು ಪ್ರಾಣಿಗಳನ್ನು ದೂರವಿಡಿ; ಸಿಂಪಡಣೆಯ ನಂತರ ಕೈ ಮತ್ತು ಬಟ್ಟೆ ತೊಳೆಯಿರಿ."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_early_blight",
+   "crop": "tomato",
+   "lang": "hi",
+   "title": "अगेती झुलसा (अर्ली ब्लाइट)",
+   "summary": "गर्म, नम मौसम में पुरानी निचली पत्तियों से शुरू होकर ऊपर फैलने वाला फफूंद रोग (अल्टरनेरिया)।",
+   "symptoms": [
+    "पुरानी पत्तियों पर छोटे काले धब्बे, जो निशाने जैसे छल्लों में बढ़ते हैं।",
+    "धब्बों के चारों ओर पीलापन; अधिक प्रभावित पत्तियाँ सूखकर गिर जाती हैं।",
+    "तने पर और डंठल के पास फल पर छल्लेदार काले धब्बे।"
+   ],
+   "cultural": [
+    "धब्बेदार निचली पत्तियाँ तोड़कर नष्ट करें।",
+    "खेत के आसपास खरपतवार और अपने आप उगे टमाटर के पौधे उखाड़ दें।",
+    "पुरानी टमाटर या आलू की फसल के पास टमाटर न लगाएँ।",
+    "अगले मौसम में नर्सरी की जगह बदलें और सहनशील किस्म लगाएँ।"
+   ],
+   "organic": [],
+   "chemical": [
+    {
+     "product": "Mancozeb 75% WG",
+     "dose": "400 g in 200 l of water per acre (about 2 g per litre)",
+     "interval": "",
+     "notes": "मैंकोजेब के अंतिम छिड़काव के कम से कम 10 दिन बाद तुड़ाई करें।"
+    },
+    {
+     "product": "Azoxystrobin 23% SC",
+     "dose": "200 ml in 200 l of water per acre (about 1 ml per litre)",
+     "interval": "",
+     "notes": ""
+    },
+    {
+     "product": "Copper oxychloride 50% WP",
+     "dose": "1000 g in 300-400 l of water per acre (about 2.5-3.3 g per litre)",
+     "interval": "",
+     "notes": ""
+    }
+   ],
+   "safety": [
+    "दवा घोलते और छिड़कते समय दस्ताने, मास्क और पूरी बाँह के कपड़े पहनें।",
+    "ठंडी सुबह या शाम को छिड़काव करें, हवा के विरुद्ध कभी न छिड़कें।",
+    "जब तक दोनों लेबल अनुमति न दें, दो दवाएँ न मिलाएँ।",
+    "बच्चों और पशुओं को दूर रखें; छिड़काव के बाद हाथ और कपड़े धोएँ।"
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_late_blight",
+   "crop": "tomato",
+   "lang": "en",
+   "title": "Late blight",
+   "summary": "A fast-spreading disease (Phytophthora) in cool, wet or foggy weather. It can kill a field within days, so act quickly.",
+   "symptoms": [
+    "Large dark, water-soaked patches on leaves, often starting at the edges.",
+    "White fuzzy growth under the leaf in the early morning.",
+    "Brown, greasy-looking patches on green fruit; stems turn dark."
+   ],
+   "cultural": [
+    "Remove and destroy affected plants and fallen leaves; keep the field clean.",
+    "Give light irrigation only; avoid wetting the leaves.",
+    "Destroy nearby volunteer tomato and potato plants."
+   ],
+   "organic": [],
+   "chemical": [
+    {
+     "product": "Mancozeb 75% WP",
+     "dose": "600-800 g in 300 l of water per acre (about 2-2.7 g per litre)",
+     "interval": "",
+     "notes": "Harvest at least 10 days after the last mancozeb spray."
+    },
+    {
+     "product": "Cymoxanil 8% + mancozeb 64% WP",
+     "dose": "600 g in 200-300 l of water per acre (about 2-3 g per litre)",
+     "interval": "",
+     "notes": ""
+    },
+    {
+     "product": "Copper oxychloride 50% WP",
+     "dose": "1000 g in 300-400 l of water per acre (about 2.5-3.3 g per litre)",
+     "interval": "",
+     "notes": ""
+    }
+   ],
+   "safety": [
+    "Wear gloves, a mask and full sleeves while mixing and spraying.",
+    "Spray in the cool morning or evening, never against the wind.",
+    "Do not mix two products unless both labels allow it.",
+    "Keep children and animals away; wash hands and clothes after spraying."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_late_blight",
+   "crop": "tomato",
+   "lang": "kn",
+   "title": "ಕೊನೆಯ ಅಂಗಮಾರಿ (ಲೇಟ್ ಬ್ಲೈಟ್)",
+   "summary": "ತಂಪಾದ, ತೇವದ ಅಥವಾ ಮಂಜಿನ ವಾತಾವರಣದಲ್ಲಿ ವೇಗವಾಗಿ ಹರಡುವ ರೋಗ (ಫೈಟೋಫ್ಥೋರಾ). ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ಹೊಲವನ್ನು ನಾಶಮಾಡಬಹುದು, ಬೇಗ ಕ್ರಮ ಕೈಗೊಳ್ಳಿ.",
+   "symptoms": [
+    "ಎಲೆಗಳ ಮೇಲೆ ದೊಡ್ಡ ಕಪ್ಪು, ನೀರಿನಲ್ಲಿ ನೆನೆದಂತಹ ಕಲೆಗಳು, ಹೆಚ್ಚಾಗಿ ಅಂಚಿನಿಂದ ಆರಂಭ.",
+    "ಮುಂಜಾನೆ ಎಲೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಬಿಳಿ ಹತ್ತಿಯಂತಹ ಬೆಳವಣಿಗೆ.",
+    "ಹಸಿ ಹಣ್ಣಿನ ಮೇಲೆ ಕಂದು, ಎಣ್ಣೆಯಂತಹ ಕಲೆಗಳು; ಕಾಂಡಗಳು ಕಪ್ಪಾಗುತ್ತವೆ."
+   ],
+   "cultural": [
+    "ಬಾಧಿತ ಗಿಡಗಳು ಮತ್ತು ಉದುರಿದ ಎಲೆಗಳನ್ನು ತೆಗೆದು ನಾಶಮಾಡಿ; ಹೊಲವನ್ನು ಸ್ವಚ್ಛವಾಗಿಡಿ.",
+    "ಹಗುರವಾಗಿ ಮಾತ್ರ ನೀರು ಹಾಯಿಸಿ; ಎಲೆಗಳನ್ನು ಒದ್ದೆ ಮಾಡಬೇಡಿ.",
+    "ಹತ್ತಿರದಲ್ಲಿ ತಾನಾಗಿ ಬೆಳೆದ ಟೊಮೆಟೊ ಮತ್ತು ಆಲೂಗಡ್ಡೆ ಗಿಡಗಳನ್ನು ನಾಶಮಾಡಿ."
+   ],
+   "organic": [],
+   "chemical": [
+    {
+     "product": "Mancozeb 75% WP",
+     "dose": "600-800 g in 300 l of water per acre (about 2-2.7 g per litre)",
+     "interval": "",
+     "notes": "ಕೊನೆಯ ಮ್ಯಾಂಕೋಜೆಬ್ ಸಿಂಪಡಣೆಯ ನಂತರ ಕನಿಷ್ಠ 10 ದಿನ ಕಳೆದು ಕೊಯ್ಲು ಮಾಡಿ."
+    },
+    {
+     "product": "Cymoxanil 8% + mancozeb 64% WP",
+     "dose": "600 g in 200-300 l of water per acre (about 2-3 g per litre)",
+     "interval": "",
+     "notes": ""
+    },
+    {
+     "product": "Copper oxychloride 50% WP",
+     "dose": "1000 g in 300-400 l of water per acre (about 2.5-3.3 g per litre)",
+     "interval": "",
+     "notes": ""
+    }
+   ],
+   "safety": [
+    "ಔಷಧಿ ಬೆರೆಸುವಾಗ ಮತ್ತು ಸಿಂಪಡಿಸುವಾಗ ಕೈಗವಸು, ಮುಖಗವಸು ಮತ್ತು ಪೂರ್ಣ ತೋಳಿನ ಬಟ್ಟೆ ಧರಿಸಿ.",
+    "ತಂಪಾದ ಬೆಳಿಗ್ಗೆ ಅಥವಾ ಸಂಜೆ ಸಿಂಪಡಿಸಿ; ಗಾಳಿಗೆ ವಿರುದ್ಧವಾಗಿ ಎಂದಿಗೂ ಸಿಂಪಡಿಸಬೇಡಿ.",
+    "ಎರಡೂ ಲೇಬಲ್‌ಗಳು ಅನುಮತಿಸದ ಹೊರತು ಎರಡು ಔಷಧಿಗಳನ್ನು ಬೆರೆಸಬೇಡಿ.",
+    "ಮಕ್ಕಳು ಮತ್ತು ಪ್ರಾಣಿಗಳನ್ನು ದೂರವಿಡಿ; ಸಿಂಪಡಣೆಯ ನಂತರ ಕೈ ಮತ್ತು ಬಟ್ಟೆ ತೊಳೆಯಿರಿ."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_late_blight",
+   "crop": "tomato",
+   "lang": "hi",
+   "title": "पछेती झुलसा (लेट ब्लाइट)",
+   "summary": "ठंडे, गीले या कोहरे वाले मौसम में तेज़ी से फैलने वाला रोग (फाइटोफ्थोरा)। कुछ ही दिनों में खेत नष्ट कर सकता है, जल्दी उपाय करें।",
+   "symptoms": [
+    "पत्तियों पर बड़े काले, पानी से भीगे जैसे धब्बे, अक्सर किनारों से शुरू।",
+    "सुबह पत्ती की निचली सतह पर सफेद रुई जैसी फफूंद।",
+    "हरे फलों पर भूरे, चिकने धब्बे; तने काले पड़ जाते हैं।"
+   ],
+   "cultural": [
+    "प्रभावित पौधे और गिरी पत्तियाँ हटाकर नष्ट करें; खेत साफ रखें।",
+    "केवल हल्की सिंचाई करें; पत्तियाँ गीली न करें।",
+    "आसपास अपने आप उगे टमाटर और आलू के पौधे नष्ट करें।"
+   ],
+   "organic": [],
+   "chemical": [
+    {
+     "product": "Mancozeb 75% WP",
+     "dose": "600-800 g in 300 l of water per acre (about 2-2.7 g per litre)",
+     "interval": "",
+     "notes": "मैंकोजेब के अंतिम छिड़काव के कम से कम 10 दिन बाद तुड़ाई करें।"
+    },
+    {
+     "product": "Cymoxanil 8% + mancozeb 64% WP",
+     "dose": "600 g in 200-300 l of water per acre (about 2-3 g per litre)",
+     "interval": "",
+     "notes": ""
+    },
+    {
+     "product": "Copper oxychloride 50% WP",
+     "dose": "1000 g in 300-400 l of water per acre (about 2.5-3.3 g per litre)",
+     "interval": "",
+     "notes": ""
+    }
+   ],
+   "safety": [
+    "दवा घोलते और छिड़कते समय दस्ताने, मास्क और पूरी बाँह के कपड़े पहनें।",
+    "ठंडी सुबह या शाम को छिड़काव करें, हवा के विरुद्ध कभी न छिड़कें।",
+    "जब तक दोनों लेबल अनुमति न दें, दो दवाएँ न मिलाएँ।",
+    "बच्चों और पशुओं को दूर रखें; छिड़काव के बाद हाथ और कपड़े धोएँ।"
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_septoria_leaf_spot",
+   "crop": "tomato",
+   "lang": "en",
+   "title": "Septoria leaf spot",
+   "summary": "A fungal leaf spot that starts on the lower leaves and moves upward, stripping the plant of leaves.",
+   "symptoms": [
+    "Many small round spots with a grey centre and a dark edge.",
+    "Spots begin on the lowest leaves and move up the plant.",
+    "Spots join together and leaves dry and fall; fruit is rarely hit."
+   ],
+   "cultural": [
+    "Remove and destroy the affected leaves and plant parts.",
+    "Keep the plants well fed; weak plants are hit hardest."
+   ],
+   "organic": [],
+   "chemical": [
+    {
+     "product": "Mancozeb 75% WP",
+     "dose": "600-800 g in 300 l of water per acre (about 2-2.7 g per litre)",
+     "interval": "",
+     "notes": "Harvest at least 10 days after the last mancozeb spray."
+    }
+   ],
+   "safety": [
+    "Wear gloves, a mask and full sleeves while mixing and spraying.",
+    "Spray in the cool morning or evening, never against the wind.",
+    "Do not mix two products unless both labels allow it.",
+    "Keep children and animals away; wash hands and clothes after spraying."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_septoria_leaf_spot",
+   "crop": "tomato",
+   "lang": "kn",
+   "title": "ಸೆಪ್ಟೋರಿಯಾ ಎಲೆ ಚುಕ್ಕೆ",
+   "summary": "ಕೆಳಗಿನ ಎಲೆಗಳಿಂದ ಆರಂಭವಾಗಿ ಮೇಲಕ್ಕೆ ಹರಡಿ ಗಿಡದ ಎಲೆಗಳನ್ನು ಉದುರಿಸುವ ಶಿಲೀಂಧ್ರ ಎಲೆ ಚುಕ್ಕೆ ರೋಗ.",
+   "symptoms": [
+    "ಬೂದು ಮಧ್ಯಭಾಗ ಮತ್ತು ಕಪ್ಪು ಅಂಚಿನ ಅನೇಕ ಸಣ್ಣ ದುಂಡನೆಯ ಚುಕ್ಕೆಗಳು.",
+    "ಚುಕ್ಕೆಗಳು ಕೆಳಗಿನ ಎಲೆಗಳಲ್ಲಿ ಆರಂಭವಾಗಿ ಮೇಲಕ್ಕೆ ಸಾಗುತ್ತವೆ.",
+    "ಚುಕ್ಕೆಗಳು ಸೇರಿ ಎಲೆಗಳು ಒಣಗಿ ಉದುರುತ್ತವೆ; ಹಣ್ಣಿಗೆ ಅಪರೂಪ."
+   ],
+   "cultural": [
+    "ಬಾಧಿತ ಎಲೆಗಳು ಮತ್ತು ಭಾಗಗಳನ್ನು ತೆಗೆದು ನಾಶಮಾಡಿ.",
+    "ಗಿಡಗಳಿಗೆ ಸರಿಯಾದ ಪೋಷಣೆ ನೀಡಿ; ದುರ್ಬಲ ಗಿಡಗಳು ಹೆಚ್ಚು ಬಾಧಿತವಾಗುತ್ತವೆ."
+   ],
+   "organic": [],
+   "chemical": [
+    {
+     "product": "Mancozeb 75% WP",
+     "dose": "600-800 g in 300 l of water per acre (about 2-2.7 g per litre)",
+     "interval": "",
+     "notes": "ಕೊನೆಯ ಮ್ಯಾಂಕೋಜೆಬ್ ಸಿಂಪಡಣೆಯ ನಂತರ ಕನಿಷ್ಠ 10 ದಿನ ಕಳೆದು ಕೊಯ್ಲು ಮಾಡಿ."
+    }
+   ],
+   "safety": [
+    "ಔಷಧಿ ಬೆರೆಸುವಾಗ ಮತ್ತು ಸಿಂಪಡಿಸುವಾಗ ಕೈಗವಸು, ಮುಖಗವಸು ಮತ್ತು ಪೂರ್ಣ ತೋಳಿನ ಬಟ್ಟೆ ಧರಿಸಿ.",
+    "ತಂಪಾದ ಬೆಳಿಗ್ಗೆ ಅಥವಾ ಸಂಜೆ ಸಿಂಪಡಿಸಿ; ಗಾಳಿಗೆ ವಿರುದ್ಧವಾಗಿ ಎಂದಿಗೂ ಸಿಂಪಡಿಸಬೇಡಿ.",
+    "ಎರಡೂ ಲೇಬಲ್‌ಗಳು ಅನುಮತಿಸದ ಹೊರತು ಎರಡು ಔಷಧಿಗಳನ್ನು ಬೆರೆಸಬೇಡಿ.",
+    "ಮಕ್ಕಳು ಮತ್ತು ಪ್ರಾಣಿಗಳನ್ನು ದೂರವಿಡಿ; ಸಿಂಪಡಣೆಯ ನಂತರ ಕೈ ಮತ್ತು ಬಟ್ಟೆ ತೊಳೆಯಿರಿ."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_septoria_leaf_spot",
+   "crop": "tomato",
+   "lang": "hi",
+   "title": "सेप्टोरिया पत्ती धब्बा",
+   "summary": "निचली पत्तियों से शुरू होकर ऊपर बढ़ने वाला फफूंद पत्ती धब्बा रोग, जो पौधे की पत्तियाँ गिरा देता है।",
+   "symptoms": [
+    "धूसर बीच और गहरे किनारे वाले कई छोटे गोल धब्बे।",
+    "धब्बे सबसे निचली पत्तियों पर शुरू होकर ऊपर बढ़ते हैं।",
+    "धब्बे मिलकर पत्तियाँ सूखकर गिर जाती हैं; फल पर कम ही होता है।"
+   ],
+   "cultural": [
+    "प्रभावित पत्तियाँ और भाग हटाकर नष्ट करें।",
+    "पौधों को उचित पोषण दें; कमज़ोर पौधे अधिक प्रभावित होते हैं।"
+   ],
+   "organic": [],
+   "chemical": [
+    {
+     "product": "Mancozeb 75% WP",
+     "dose": "600-800 g in 300 l of water per acre (about 2-2.7 g per litre)",
+     "interval": "",
+     "notes": "मैंकोजेब के अंतिम छिड़काव के कम से कम 10 दिन बाद तुड़ाई करें।"
+    }
+   ],
+   "safety": [
+    "दवा घोलते और छिड़कते समय दस्ताने, मास्क और पूरी बाँह के कपड़े पहनें।",
+    "ठंडी सुबह या शाम को छिड़काव करें, हवा के विरुद्ध कभी न छिड़कें।",
+    "जब तक दोनों लेबल अनुमति न दें, दो दवाएँ न मिलाएँ।",
+    "बच्चों और पशुओं को दूर रखें; छिड़काव के बाद हाथ और कपड़े धोएँ।"
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_bacterial_spot",
+   "crop": "tomato",
+   "lang": "en",
+   "title": "Bacterial leaf spot",
+   "summary": "A bacterial disease spread by rain splash and infected seed. Fungicides alone do not control it.",
+   "symptoms": [
+    "Small brown, water-soaked round spots on leaves with a yellow ring around them.",
+    "Older leaves can drop off.",
+    "Raised, rough, scabby brown spots on green fruit."
+   ],
+   "cultural": [
+    "Use seed and seedlings from healthy plants only.",
+    "Remove stray tomato plants and old crop debris.",
+    "Avoid overhead watering; do not work in the field when the plants are wet."
+   ],
+   "organic": [],
+   "chemical": [
+    {
+     "product": "Streptomycin sulphate 9% + tetracycline hydrochloride 1% SP (streptocycline)",
+     "dose": "40-100 ppm (about 0.4-1 g in 10 litres of water)",
+     "interval": "Two sprays: one in the nursery, one after transplanting.",
+     "notes": ""
+    }
+   ],
+   "safety": [
+    "Wear gloves, a mask and full sleeves while mixing and spraying.",
+    "Spray in the cool morning or evening, never against the wind.",
+    "Do not mix two products unless both labels allow it.",
+    "Keep children and animals away; wash hands and clothes after spraying."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_bacterial_spot",
+   "crop": "tomato",
+   "lang": "kn",
+   "title": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಎಲೆ ಚುಕ್ಕೆ",
+   "summary": "ಮಳೆ ಹನಿ ಮತ್ತು ಸೋಂಕಿತ ಬೀಜದಿಂದ ಹರಡುವ ಬ್ಯಾಕ್ಟೀರಿಯಾ ರೋಗ. ಶಿಲೀಂಧ್ರನಾಶಕಗಳು ಮಾತ್ರ ಇದನ್ನು ನಿಯಂತ್ರಿಸುವುದಿಲ್ಲ.",
+   "symptoms": [
+    "ಎಲೆಗಳ ಮೇಲೆ ಹಳದಿ ಉಂಗುರವಿರುವ ಸಣ್ಣ ಕಂದು, ನೀರಿನಲ್ಲಿ ನೆನೆದಂತಹ ದುಂಡನೆಯ ಚುಕ್ಕೆಗಳು.",
+    "ಹಳೆಯ ಎಲೆಗಳು ಉದುರಬಹುದು.",
+    "ಹಸಿ ಹಣ್ಣಿನ ಮೇಲೆ ಉಬ್ಬಿದ, ಒರಟಾದ ಕಂದು ಚುಕ್ಕೆಗಳು."
+   ],
+   "cultural": [
+    "ಆರೋಗ್ಯಕರ ಗಿಡಗಳ ಬೀಜ ಮತ್ತು ಸಸಿಗಳನ್ನು ಮಾತ್ರ ಬಳಸಿ.",
+    "ತಾನಾಗಿ ಬೆಳೆದ ಟೊಮೆಟೊ ಗಿಡಗಳು ಮತ್ತು ಹಳೆಯ ಬೆಳೆ ಉಳಿಕೆಗಳನ್ನು ತೆಗೆಯಿರಿ.",
+    "ಮೇಲಿನಿಂದ ನೀರು ಹಾಯಿಸಬೇಡಿ; ಗಿಡಗಳು ಒದ್ದೆಯಾಗಿರುವಾಗ ಹೊಲದಲ್ಲಿ ಕೆಲಸ ಮಾಡಬೇಡಿ."
+   ],
+   "organic": [],
+   "chemical": [
+    {
+     "product": "Streptomycin sulphate 9% + tetracycline hydrochloride 1% SP (streptocycline)",
+     "dose": "40-100 ppm (about 0.4-1 g in 10 litres of water)",
+     "interval": "ಎರಡು ಸಿಂಪಡಣೆ: ಒಂದು ಸಸಿಮಡಿಯಲ್ಲಿ, ಒಂದು ನಾಟಿಯ ನಂತರ.",
+     "notes": ""
+    }
+   ],
+   "safety": [
+    "ಔಷಧಿ ಬೆರೆಸುವಾಗ ಮತ್ತು ಸಿಂಪಡಿಸುವಾಗ ಕೈಗವಸು, ಮುಖಗವಸು ಮತ್ತು ಪೂರ್ಣ ತೋಳಿನ ಬಟ್ಟೆ ಧರಿಸಿ.",
+    "ತಂಪಾದ ಬೆಳಿಗ್ಗೆ ಅಥವಾ ಸಂಜೆ ಸಿಂಪಡಿಸಿ; ಗಾಳಿಗೆ ವಿರುದ್ಧವಾಗಿ ಎಂದಿಗೂ ಸಿಂಪಡಿಸಬೇಡಿ.",
+    "ಎರಡೂ ಲೇಬಲ್‌ಗಳು ಅನುಮತಿಸದ ಹೊರತು ಎರಡು ಔಷಧಿಗಳನ್ನು ಬೆರೆಸಬೇಡಿ.",
+    "ಮಕ್ಕಳು ಮತ್ತು ಪ್ರಾಣಿಗಳನ್ನು ದೂರವಿಡಿ; ಸಿಂಪಡಣೆಯ ನಂತರ ಕೈ ಮತ್ತು ಬಟ್ಟೆ ತೊಳೆಯಿರಿ."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_bacterial_spot",
+   "crop": "tomato",
+   "lang": "hi",
+   "title": "जीवाणु पत्ती धब्बा",
+   "summary": "बारिश की बूँदों और संक्रमित बीज से फैलने वाला जीवाणु रोग। केवल फफूंदनाशक इसे नियंत्रित नहीं करते।",
+   "symptoms": [
+    "पत्तियों पर पीले घेरे वाले छोटे भूरे, पानी से भीगे जैसे गोल धब्बे।",
+    "पुरानी पत्तियाँ गिर सकती हैं।",
+    "हरे फलों पर उभरे, खुरदरे भूरे धब्बे।"
+   ],
+   "cultural": [
+    "केवल स्वस्थ पौधों के बीज और पौध का उपयोग करें।",
+    "अपने आप उगे टमाटर के पौधे और पुरानी फसल के अवशेष हटाएँ।",
+    "ऊपर से पानी न दें; पौधे गीले हों तो खेत में काम न करें।"
+   ],
+   "organic": [],
+   "chemical": [
+    {
+     "product": "Streptomycin sulphate 9% + tetracycline hydrochloride 1% SP (streptocycline)",
+     "dose": "40-100 ppm (about 0.4-1 g in 10 litres of water)",
+     "interval": "दो छिड़काव: एक नर्सरी में, एक रोपाई के बाद।",
+     "notes": ""
+    }
+   ],
+   "safety": [
+    "दवा घोलते और छिड़कते समय दस्ताने, मास्क और पूरी बाँह के कपड़े पहनें।",
+    "ठंडी सुबह या शाम को छिड़काव करें, हवा के विरुद्ध कभी न छिड़कें।",
+    "जब तक दोनों लेबल अनुमति न दें, दो दवाएँ न मिलाएँ।",
+    "बच्चों और पशुओं को दूर रखें; छिड़काव के बाद हाथ और कपड़े धोएँ।"
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_yellow_leaf_curl_virus",
+   "crop": "tomato",
+   "lang": "en",
+   "title": "Leaf curl virus",
+   "summary": "A virus carried by whiteflies. Infected plants cannot be cured; protect healthy plants by controlling whiteflies.",
+   "symptoms": [
+    "Leaves curl downward and crinkle; new leaves are yellowish.",
+    "Old leaves turn thick, leathery and brittle.",
+    "Plants are stunted and bushy and set little fruit."
+   ],
+   "cultural": [
+    "Pull out and destroy infected plants early.",
+    "Raise seedlings under insect net; never transplant sick seedlings.",
+    "Grow maize or sorghum around the field as a barrier.",
+    "Put up yellow sticky traps, 10 per acre, to catch whiteflies.",
+    "Next season, use a leaf-curl-tolerant variety (ask your KVK)."
+   ],
+   "organic": [
+    "Spray neem seed kernel extract (NSKE) 5%.",
+    "Or azadirachtin 5% neem extract: 80 g in 160 l of water per acre (about 0.5 g per litre)."
+   ],
+   "chemical": [
+    {
+     "product": "Imidacloprid 17.8% SL",
+     "dose": "60-70 ml in 200 l of water per acre (about 0.3-0.35 ml per litre)",
+     "interval": "",
+     "notes": "Controls the whitefly, not the virus. Harvest at least 3 days after spraying."
+    },
+    {
+     "product": "Thiamethoxam 25% WG",
+     "dose": "80 g in 200 l of water per acre (about 0.4 g per litre)",
+     "interval": "",
+     "notes": "Controls the whitefly, not the virus."
+    }
+   ],
+   "safety": [
+    "Wear gloves, a mask and full sleeves while mixing and spraying.",
+    "Spray in the cool morning or evening, never against the wind.",
+    "Do not mix two products unless both labels allow it.",
+    "Keep children and animals away; wash hands and clothes after spraying."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_yellow_leaf_curl_virus",
+   "crop": "tomato",
+   "lang": "kn",
+   "title": "ಎಲೆ ಮುದುಡು ವೈರಸ್",
+   "summary": "ಬಿಳಿನೊಣಗಳಿಂದ ಹರಡುವ ವೈರಸ್. ಸೋಂಕಿತ ಗಿಡಗಳನ್ನು ಗುಣಪಡಿಸಲಾಗದು; ಬಿಳಿನೊಣ ನಿಯಂತ್ರಿಸಿ ಆರೋಗ್ಯಕರ ಗಿಡಗಳನ್ನು ರಕ್ಷಿಸಿ.",
+   "symptoms": [
+    "ಎಲೆಗಳು ಕೆಳಮುಖವಾಗಿ ಮುದುಡಿ ಸುಕ್ಕಾಗುತ್ತವೆ; ಹೊಸ ಎಲೆಗಳು ಹಳದಿಯಾಗಿರುತ್ತವೆ.",
+    "ಹಳೆಯ ಎಲೆಗಳು ದಪ್ಪ, ಚರ್ಮದಂತೆ ಮತ್ತು ಸುಲಭವಾಗಿ ಮುರಿಯುವಂತಾಗುತ್ತವೆ.",
+    "ಗಿಡಗಳು ಕುಂಠಿತವಾಗಿ ಪೊದೆಯಂತಾಗುತ್ತವೆ, ಕಡಿಮೆ ಹಣ್ಣು ಬಿಡುತ್ತವೆ."
+   ],
+   "cultural": [
+    "ಸೋಂಕಿತ ಗಿಡಗಳನ್ನು ಬೇಗನೆ ಕಿತ್ತು ನಾಶಮಾಡಿ.",
+    "ಕೀಟ ಬಲೆಯ ಅಡಿಯಲ್ಲಿ ಸಸಿ ಬೆಳೆಸಿ; ರೋಗಪೀಡಿತ ಸಸಿಗಳನ್ನು ನಾಟಿ ಮಾಡಬೇಡಿ.",
+    "ಹೊಲದ ಸುತ್ತ ಮೆಕ್ಕೆಜೋಳ ಅಥವಾ ಜೋಳವನ್ನು ತಡೆಬೆಳೆಯಾಗಿ ಬೆಳೆಸಿ.",
+    "ಬಿಳಿನೊಣ ಹಿಡಿಯಲು ಎಕರೆಗೆ 10 ಹಳದಿ ಅಂಟು ಬಲೆಗಳನ್ನು ಇಡಿ.",
+    "ಮುಂದಿನ ಹಂಗಾಮಿನಲ್ಲಿ ಎಲೆ ಮುದುಡು ಸಹಿಷ್ಣು ತಳಿ ಬಳಸಿ (ನಿಮ್ಮ ಕೆವಿಕೆ ಕೇಳಿ)."
+   ],
+   "organic": [
+    "ಬೇವಿನ ಬೀಜದ ತಿರುಳಿನ ಸಾರ (NSKE) 5% ಸಿಂಪಡಿಸಿ.",
+    "ಅಥವಾ ಅಜಾಡಿರಾಕ್ಟಿನ್ 5% ಬೇವಿನ ಸಾರ: ಎಕರೆಗೆ 160 ಲೀ ನೀರಿನಲ್ಲಿ 80 ಗ್ರಾಂ (ಸುಮಾರು ಲೀಟರ್‌ಗೆ 0.5 ಗ್ರಾಂ)."
+   ],
+   "chemical": [
+    {
+     "product": "Imidacloprid 17.8% SL",
+     "dose": "60-70 ml in 200 l of water per acre (about 0.3-0.35 ml per litre)",
+     "interval": "",
+     "notes": "ಇದು ಬಿಳಿನೊಣವನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ, ವೈರಸ್ ಅನ್ನು ಅಲ್ಲ. ಸಿಂಪಡಣೆಯ ನಂತರ ಕನಿಷ್ಠ 3 ದಿನ ಕಳೆದು ಕೊಯ್ಲು ಮಾಡಿ."
+    },
+    {
+     "product": "Thiamethoxam 25% WG",
+     "dose": "80 g in 200 l of water per acre (about 0.4 g per litre)",
+     "interval": "",
+     "notes": "ಇದು ಬಿಳಿನೊಣವನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ, ವೈರಸ್ ಅನ್ನು ಅಲ್ಲ."
+    }
+   ],
+   "safety": [
+    "ಔಷಧಿ ಬೆರೆಸುವಾಗ ಮತ್ತು ಸಿಂಪಡಿಸುವಾಗ ಕೈಗವಸು, ಮುಖಗವಸು ಮತ್ತು ಪೂರ್ಣ ತೋಳಿನ ಬಟ್ಟೆ ಧರಿಸಿ.",
+    "ತಂಪಾದ ಬೆಳಿಗ್ಗೆ ಅಥವಾ ಸಂಜೆ ಸಿಂಪಡಿಸಿ; ಗಾಳಿಗೆ ವಿರುದ್ಧವಾಗಿ ಎಂದಿಗೂ ಸಿಂಪಡಿಸಬೇಡಿ.",
+    "ಎರಡೂ ಲೇಬಲ್‌ಗಳು ಅನುಮತಿಸದ ಹೊರತು ಎರಡು ಔಷಧಿಗಳನ್ನು ಬೆರೆಸಬೇಡಿ.",
+    "ಮಕ್ಕಳು ಮತ್ತು ಪ್ರಾಣಿಗಳನ್ನು ದೂರವಿಡಿ; ಸಿಂಪಡಣೆಯ ನಂತರ ಕೈ ಮತ್ತು ಬಟ್ಟೆ ತೊಳೆಯಿರಿ."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_yellow_leaf_curl_virus",
+   "crop": "tomato",
+   "lang": "hi",
+   "title": "पत्ती मरोड़ वायरस",
+   "summary": "सफेद मक्खी से फैलने वाला वायरस। संक्रमित पौधे ठीक नहीं होते; सफेद मक्खी नियंत्रित करके स्वस्थ पौधों को बचाएँ।",
+   "symptoms": [
+    "पत्तियाँ नीचे की ओर मुड़कर सिकुड़ जाती हैं; नई पत्तियाँ पीली होती हैं।",
+    "पुरानी पत्तियाँ मोटी, चमड़े जैसी और भुरभुरी हो जाती हैं।",
+    "पौधे बौने और झाड़ीदार हो जाते हैं, कम फल लगते हैं।"
+   ],
+   "cultural": [
+    "संक्रमित पौधे जल्दी उखाड़कर नष्ट करें।",
+    "कीट जाली के नीचे पौध तैयार करें; रोगी पौध न रोपें।",
+    "खेत के चारों ओर मक्का या ज्वार की अवरोधक फसल लगाएँ।",
+    "सफेद मक्खी पकड़ने के लिए प्रति एकड़ 10 पीले चिपचिपे ट्रैप लगाएँ।",
+    "अगले मौसम में पत्ती मरोड़ सहनशील किस्म लगाएँ (अपने केवीके से पूछें)।"
+   ],
+   "organic": [
+    "नीम बीज गिरी अर्क (NSKE) 5% का छिड़काव करें।",
+    "या एज़ाडिरेक्टिन 5% नीम अर्क: प्रति एकड़ 160 लीटर पानी में 80 ग्राम (लगभग 0.5 ग्राम प्रति लीटर)।"
+   ],
+   "chemical": [
+    {
+     "product": "Imidacloprid 17.8% SL",
+     "dose": "60-70 ml in 200 l of water per acre (about 0.3-0.35 ml per litre)",
+     "interval": "",
+     "notes": "यह सफेद मक्खी को नियंत्रित करता है, वायरस को नहीं। छिड़काव के कम से कम 3 दिन बाद तुड़ाई करें।"
+    },
+    {
+     "product": "Thiamethoxam 25% WG",
+     "dose": "80 g in 200 l of water per acre (about 0.4 g per litre)",
+     "interval": "",
+     "notes": "यह सफेद मक्खी को नियंत्रित करता है, वायरस को नहीं।"
+    }
+   ],
+   "safety": [
+    "दवा घोलते और छिड़कते समय दस्ताने, मास्क और पूरी बाँह के कपड़े पहनें।",
+    "ठंडी सुबह या शाम को छिड़काव करें, हवा के विरुद्ध कभी न छिड़कें।",
+    "जब तक दोनों लेबल अनुमति न दें, दो दवाएँ न मिलाएँ।",
+    "बच्चों और पशुओं को दूर रखें; छिड़काव के बाद हाथ और कपड़े धोएँ।"
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_mosaic_virus",
+   "crop": "tomato",
+   "lang": "en",
+   "title": "Mosaic virus",
+   "summary": "A virus spread by infected seed, hands and tools. No spray cures it; prevention is the only control.",
+   "symptoms": [
+    "Light and dark green patchy (mosaic) pattern on leaves.",
+    "Leaves are small, puckered and twisted; sometimes thin like fern leaves.",
+    "Plants are stunted, pale and spindly."
+   ],
+   "cultural": [
+    "Pull out and destroy infected plants; wash hands and tools afterwards.",
+    "Use seed from healthy plants only; never transplant sick seedlings.",
+    "Do not smoke or chew tobacco while handling plants.",
+    "Rotate with crops other than tobacco, potato, chilli, capsicum or brinjal."
+   ],
+   "organic": [],
+   "chemical": [],
+   "safety": [
+    "Do not spray chemicals for this disease: they do not work against the virus."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_mosaic_virus",
+   "crop": "tomato",
+   "lang": "kn",
+   "title": "ಮೊಸಾಯಿಕ್ ವೈರಸ್",
+   "summary": "ಸೋಂಕಿತ ಬೀಜ, ಕೈ ಮತ್ತು ಉಪಕರಣಗಳಿಂದ ಹರಡುವ ವೈರಸ್. ಯಾವುದೇ ಸಿಂಪಡಣೆ ಇದನ್ನು ಗುಣಪಡಿಸದು; ತಡೆಗಟ್ಟುವುದೇ ಏಕೈಕ ಉಪಾಯ.",
+   "symptoms": [
+    "ಎಲೆಗಳ ಮೇಲೆ ತಿಳಿ ಮತ್ತು ಗಾಢ ಹಸಿರಿನ ತೇಪೆ (ಮೊಸಾಯಿಕ್) ಮಾದರಿ.",
+    "ಎಲೆಗಳು ಸಣ್ಣದಾಗಿ, ಸುಕ್ಕಾಗಿ, ತಿರುಚಿಕೊಂಡಿರುತ್ತವೆ; ಕೆಲವೊಮ್ಮೆ ಜರೀಗಿಡದ ಎಲೆಯಂತೆ ತೆಳ್ಳಗೆ.",
+    "ಗಿಡಗಳು ಕುಂಠಿತ, ಮಸುಕು ಮತ್ತು ಸಣಕಲು."
+   ],
+   "cultural": [
+    "ಸೋಂಕಿತ ಗಿಡಗಳನ್ನು ಕಿತ್ತು ನಾಶಮಾಡಿ; ನಂತರ ಕೈ ಮತ್ತು ಉಪಕರಣಗಳನ್ನು ತೊಳೆಯಿರಿ.",
+    "ಆರೋಗ್ಯಕರ ಗಿಡಗಳ ಬೀಜ ಮಾತ್ರ ಬಳಸಿ; ರೋಗಪೀಡಿತ ಸಸಿಗಳನ್ನು ನಾಟಿ ಮಾಡಬೇಡಿ.",
+    "ಗಿಡಗಳನ್ನು ಮುಟ್ಟುವಾಗ ಧೂಮಪಾನ ಅಥವಾ ತಂಬಾಕು ಜಗಿಯಬೇಡಿ.",
+    "ತಂಬಾಕು, ಆಲೂಗಡ್ಡೆ, ಮೆಣಸಿನಕಾಯಿ, ದಪ್ಪಮೆಣಸು ಅಥವಾ ಬದನೆ ಬಿಟ್ಟು ಬೇರೆ ಬೆಳೆಯೊಂದಿಗೆ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ."
+   ],
+   "organic": [],
+   "chemical": [],
+   "safety": [
+    "ಈ ರೋಗಕ್ಕೆ ರಾಸಾಯನಿಕ ಸಿಂಪಡಿಸಬೇಡಿ: ಅವು ವೈರಸ್ ವಿರುದ್ಧ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_mosaic_virus",
+   "crop": "tomato",
+   "lang": "hi",
+   "title": "मोज़ेक वायरस",
+   "summary": "संक्रमित बीज, हाथों और औज़ारों से फैलने वाला वायरस। कोई छिड़काव इसे ठीक नहीं करता; रोकथाम ही एकमात्र उपाय है।",
+   "symptoms": [
+    "पत्तियों पर हल्के और गहरे हरे रंग का चितकबरा (मोज़ेक) पैटर्न।",
+    "पत्तियाँ छोटी, सिकुड़ी और मुड़ी हुई; कभी-कभी फर्न की पत्ती जैसी पतली।",
+    "पौधे बौने, पीले और कमज़ोर।"
+   ],
+   "cultural": [
+    "संक्रमित पौधे उखाड़कर नष्ट करें; बाद में हाथ और औज़ार धोएँ।",
+    "केवल स्वस्थ पौधों का बीज लें; रोगी पौध न रोपें।",
+    "पौधों को छूते समय धूम्रपान न करें और तंबाकू न चबाएँ।",
+    "तंबाकू, आलू, मिर्च, शिमला मिर्च या बैंगन के अलावा अन्य फसलों से फसल चक्र अपनाएँ।"
+   ],
+   "organic": [],
+   "chemical": [],
+   "safety": [
+    "इस रोग के लिए रसायन न छिड़कें: वे वायरस पर काम नहीं करते।"
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_spider_mites",
+   "crop": "tomato",
+   "lang": "en",
+   "title": "Red spider mite",
+   "summary": "Tiny red mites under the leaves suck the sap in hot, dry weather. Look under the leaves with a hand lens.",
+   "symptoms": [
+    "Fine yellow or white speckles on the upper side of leaves.",
+    "Very fine webbing and tiny red dots under the leaves.",
+    "Leaves turn bronze, dry and fall."
+   ],
+   "cultural": [
+    "Remove and destroy badly affected plants.",
+    "Grow tall border crops such as maize or sorghum.",
+    "Protect natural enemies (predatory mites, ladybird beetles, lacewings): avoid unnecessary sprays."
+   ],
+   "organic": [],
+   "chemical": [
+    {
+     "product": "Fenazaquin 10% EC",
+     "dose": "500 ml in 200 l of water per acre (about 2.5 ml per litre)",
+     "interval": "",
+     "notes": "Spray the underside of the leaves."
+    }
+   ],
+   "safety": [
+    "Wear gloves, a mask and full sleeves while mixing and spraying.",
+    "Spray in the cool morning or evening, never against the wind.",
+    "Do not mix two products unless both labels allow it.",
+    "Keep children and animals away; wash hands and clothes after spraying."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_spider_mites",
+   "crop": "tomato",
+   "lang": "kn",
+   "title": "ಕೆಂಪು ಜೇಡ ನುಸಿ",
+   "summary": "ಬಿಸಿ, ಒಣ ವಾತಾವರಣದಲ್ಲಿ ಎಲೆಗಳ ಕೆಳಗಿರುವ ಸಣ್ಣ ಕೆಂಪು ನುಸಿಗಳು ರಸ ಹೀರುತ್ತವೆ. ಭೂತಗನ್ನಡಿಯಿಂದ ಎಲೆಯ ಕೆಳಭಾಗ ನೋಡಿ.",
+   "symptoms": [
+    "ಎಲೆಯ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಸಣ್ಣ ಹಳದಿ ಅಥವಾ ಬಿಳಿ ಚುಕ್ಕೆಗಳು.",
+    "ಎಲೆಯ ಕೆಳಗೆ ತೆಳುವಾದ ಬಲೆ ಮತ್ತು ಸಣ್ಣ ಕೆಂಪು ಚುಕ್ಕೆಗಳು.",
+    "ಎಲೆಗಳು ಕಂಚಿನ ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ಒಣಗಿ ಉದುರುತ್ತವೆ."
+   ],
+   "cultural": [
+    "ಹೆಚ್ಚು ಬಾಧಿತ ಗಿಡಗಳನ್ನು ತೆಗೆದು ನಾಶಮಾಡಿ.",
+    "ಮೆಕ್ಕೆಜೋಳ ಅಥವಾ ಜೋಳದಂತಹ ಎತ್ತರದ ಅಂಚಿನ ಬೆಳೆ ಬೆಳೆಸಿ.",
+    "ನೈಸರ್ಗಿಕ ಶತ್ರುಗಳನ್ನು (ಪರಭಕ್ಷಕ ನುಸಿ, ಗುಲಗಂಜಿ ಹುಳು, ಲೇಸ್‌ವಿಂಗ್) ರಕ್ಷಿಸಿ: ಅನಗತ್ಯ ಸಿಂಪಡಣೆ ಬೇಡ."
+   ],
+   "organic": [],
+   "chemical": [
+    {
+     "product": "Fenazaquin 10% EC",
+     "dose": "500 ml in 200 l of water per acre (about 2.5 ml per litre)",
+     "interval": "",
+     "notes": "ಎಲೆಗಳ ಕೆಳಭಾಗಕ್ಕೆ ಸಿಂಪಡಿಸಿ."
+    }
+   ],
+   "safety": [
+    "ಔಷಧಿ ಬೆರೆಸುವಾಗ ಮತ್ತು ಸಿಂಪಡಿಸುವಾಗ ಕೈಗವಸು, ಮುಖಗವಸು ಮತ್ತು ಪೂರ್ಣ ತೋಳಿನ ಬಟ್ಟೆ ಧರಿಸಿ.",
+    "ತಂಪಾದ ಬೆಳಿಗ್ಗೆ ಅಥವಾ ಸಂಜೆ ಸಿಂಪಡಿಸಿ; ಗಾಳಿಗೆ ವಿರುದ್ಧವಾಗಿ ಎಂದಿಗೂ ಸಿಂಪಡಿಸಬೇಡಿ.",
+    "ಎರಡೂ ಲೇಬಲ್‌ಗಳು ಅನುಮತಿಸದ ಹೊರತು ಎರಡು ಔಷಧಿಗಳನ್ನು ಬೆರೆಸಬೇಡಿ.",
+    "ಮಕ್ಕಳು ಮತ್ತು ಪ್ರಾಣಿಗಳನ್ನು ದೂರವಿಡಿ; ಸಿಂಪಡಣೆಯ ನಂತರ ಕೈ ಮತ್ತು ಬಟ್ಟೆ ತೊಳೆಯಿರಿ."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_spider_mites",
+   "crop": "tomato",
+   "lang": "hi",
+   "title": "लाल मकड़ी (माइट)",
+   "summary": "गर्म, सूखे मौसम में पत्तियों के नीचे छोटी लाल माइट रस चूसती हैं। आवर्धक लेंस से पत्ती की निचली सतह देखें।",
+   "symptoms": [
+    "पत्तियों की ऊपरी सतह पर बारीक पीले या सफेद धब्बे।",
+    "पत्तियों के नीचे बहुत महीन जाला और छोटे लाल बिंदु।",
+    "पत्तियाँ काँसे जैसी होकर सूखती और गिरती हैं।"
+   ],
+   "cultural": [
+    "अधिक प्रभावित पौधे हटाकर नष्ट करें।",
+    "मक्का या ज्वार जैसी ऊँची मेड़ फसल लगाएँ।",
+    "प्राकृतिक शत्रुओं (शिकारी माइट, लेडीबर्ड बीटल, लेसविंग) को बचाएँ: अनावश्यक छिड़काव न करें।"
+   ],
+   "organic": [],
+   "chemical": [
+    {
+     "product": "Fenazaquin 10% EC",
+     "dose": "500 ml in 200 l of water per acre (about 2.5 ml per litre)",
+     "interval": "",
+     "notes": "पत्तियों की निचली सतह पर छिड़काव करें।"
+    }
+   ],
+   "safety": [
+    "दवा घोलते और छिड़कते समय दस्ताने, मास्क और पूरी बाँह के कपड़े पहनें।",
+    "ठंडी सुबह या शाम को छिड़काव करें, हवा के विरुद्ध कभी न छिड़कें।",
+    "जब तक दोनों लेबल अनुमति न दें, दो दवाएँ न मिलाएँ।",
+    "बच्चों और पशुओं को दूर रखें; छिड़काव के बाद हाथ और कपड़े धोएँ।"
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_leaf_mold",
+   "crop": "tomato",
+   "lang": "en",
+   "title": "Leaf mould",
+   "summary": "A fungal disease of humid, crowded crops and polyhouses. Improving air flow is the main control.",
+   "symptoms": [
+    "Pale yellow patches on the upper side of older leaves.",
+    "Olive-green to brown velvety growth under those patches.",
+    "Leaves curl, dry and fall."
+   ],
+   "cultural": [
+    "Remove and destroy affected leaves.",
+    "Space and stake plants so air moves between them; prune the lower leaves.",
+    "In a polyhouse, ventilate well and avoid wetting the leaves."
+   ],
+   "organic": [],
+   "chemical": [],
+   "safety": [
+    "The source used here gives no spray dose for leaf mould. Ask your Krishi Vigyan Kendra before spraying."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_leaf_mold",
+   "crop": "tomato",
+   "lang": "kn",
+   "title": "ಎಲೆ ಬೂಷ್ಟು (ಲೀಫ್ ಮೋಲ್ಡ್)",
+   "summary": "ತೇವಾಂಶ ಹೆಚ್ಚಿರುವ, ದಟ್ಟವಾದ ಬೆಳೆ ಮತ್ತು ಪಾಲಿಹೌಸ್‌ಗಳ ಶಿಲೀಂಧ್ರ ರೋಗ. ಗಾಳಿಯಾಡುವಂತೆ ಮಾಡುವುದೇ ಮುಖ್ಯ ನಿಯಂತ್ರಣ.",
+   "symptoms": [
+    "ಹಳೆಯ ಎಲೆಗಳ ಮೇಲ್ಭಾಗದಲ್ಲಿ ತಿಳಿ ಹಳದಿ ತೇಪೆಗಳು.",
+    "ಆ ತೇಪೆಗಳ ಕೆಳಗೆ ಆಲಿವ್ ಹಸಿರು-ಕಂದು ಮಖಮಲ್‌ನಂತಹ ಬೆಳವಣಿಗೆ.",
+    "ಎಲೆಗಳು ಮುದುಡಿ, ಒಣಗಿ ಉದುರುತ್ತವೆ."
+   ],
+   "cultural": [
+    "ಬಾಧಿತ ಎಲೆಗಳನ್ನು ತೆಗೆದು ನಾಶಮಾಡಿ.",
+    "ಗಿಡಗಳ ನಡುವೆ ಗಾಳಿ ಆಡುವಂತೆ ಅಂತರ ಕೊಡಿ, ಆಧಾರ ಕೊಡಿ; ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ.",
+    "ಪಾಲಿಹೌಸ್‌ನಲ್ಲಿ ಚೆನ್ನಾಗಿ ಗಾಳಿಯಾಡಿಸಿ ಮತ್ತು ಎಲೆಗಳನ್ನು ಒದ್ದೆ ಮಾಡಬೇಡಿ."
+   ],
+   "organic": [],
+   "chemical": [],
+   "safety": [
+    "ಇಲ್ಲಿ ಬಳಸಿದ ಮೂಲದಲ್ಲಿ ಎಲೆ ಬೂಷ್ಟಿಗೆ ಸಿಂಪಡಣೆ ಪ್ರಮಾಣ ಇಲ್ಲ. ಸಿಂಪಡಿಸುವ ಮೊದಲು ನಿಮ್ಮ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರವನ್ನು ಕೇಳಿ."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_leaf_mold",
+   "crop": "tomato",
+   "lang": "hi",
+   "title": "पत्ती फफूंद (लीफ मोल्ड)",
+   "summary": "अधिक नमी वाली, घनी फसलों और पॉलीहाउस का फफूंद रोग। हवा का आवागमन बढ़ाना ही मुख्य नियंत्रण है।",
+   "symptoms": [
+    "पुरानी पत्तियों की ऊपरी सतह पर हल्के पीले धब्बे।",
+    "उन धब्बों के नीचे जैतूनी हरी-भूरी मखमली फफूंद।",
+    "पत्तियाँ मुड़कर सूखती और गिरती हैं।"
+   ],
+   "cultural": [
+    "प्रभावित पत्तियाँ हटाकर नष्ट करें।",
+    "पौधों के बीच हवा चलने के लिए दूरी और सहारा दें; निचली पत्तियाँ काटें।",
+    "पॉलीहाउस में अच्छा वायु संचार रखें और पत्तियाँ गीली न करें।"
+   ],
+   "organic": [],
+   "chemical": [],
+   "safety": [
+    "यहाँ उपयोग किए गए स्रोत में पत्ती फफूंद के लिए छिड़काव की मात्रा नहीं है। छिड़काव से पहले अपने कृषि विज्ञान केंद्र से पूछें।"
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_target_spot",
+   "crop": "tomato",
+   "lang": "en",
+   "title": "Target spot",
+   "summary": "A fungal disease (Corynespora) of warm, humid weather that causes ringed spots on leaves and fruit.",
+   "symptoms": [
+    "Brown spots with light and dark rings on leaves.",
+    "Spots join and leaves dry; sunken spots can appear on fruit."
+   ],
+   "cultural": [
+    "Remove and destroy affected leaves and crop debris after harvest.",
+    "Improve air flow: wider spacing, staking, pruning lower leaves.",
+    "Avoid wetting the leaves when watering."
+   ],
+   "organic": [],
+   "chemical": [],
+   "safety": [
+    "The source used here gives no spray dose for target spot. Ask your Krishi Vigyan Kendra before spraying."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_target_spot",
+   "crop": "tomato",
+   "lang": "kn",
+   "title": "ಟಾರ್ಗೆಟ್ ಚುಕ್ಕೆ",
+   "summary": "ಬೆಚ್ಚಗಿನ, ತೇವದ ವಾತಾವರಣದಲ್ಲಿ ಎಲೆ ಮತ್ತು ಹಣ್ಣಿನ ಮೇಲೆ ಉಂಗುರ ಚುಕ್ಕೆ ಉಂಟುಮಾಡುವ ಶಿಲೀಂಧ್ರ ರೋಗ (ಕೊರಿನೆಸ್ಪೋರಾ).",
+   "symptoms": [
+    "ಎಲೆಗಳ ಮೇಲೆ ತಿಳಿ ಮತ್ತು ಗಾಢ ಉಂಗುರಗಳಿರುವ ಕಂದು ಚುಕ್ಕೆಗಳು.",
+    "ಚುಕ್ಕೆಗಳು ಸೇರಿ ಎಲೆಗಳು ಒಣಗುತ್ತವೆ; ಹಣ್ಣಿನ ಮೇಲೆ ಗುಳಿಬಿದ್ದ ಚುಕ್ಕೆಗಳು ಬರಬಹುದು."
+   ],
+   "cultural": [
+    "ಬಾಧಿತ ಎಲೆಗಳು ಮತ್ತು ಕೊಯ್ಲಿನ ನಂತರದ ಬೆಳೆ ಉಳಿಕೆಗಳನ್ನು ತೆಗೆದು ನಾಶಮಾಡಿ.",
+    "ಗಾಳಿಯಾಡುವಂತೆ ಮಾಡಿ: ಹೆಚ್ಚು ಅಂತರ, ಆಧಾರ, ಕೆಳಗಿನ ಎಲೆ ಕತ್ತರಿಸುವುದು.",
+    "ನೀರು ಹಾಯಿಸುವಾಗ ಎಲೆಗಳನ್ನು ಒದ್ದೆ ಮಾಡಬೇಡಿ."
+   ],
+   "organic": [],
+   "chemical": [],
+   "safety": [
+    "ಇಲ್ಲಿ ಬಳಸಿದ ಮೂಲದಲ್ಲಿ ಟಾರ್ಗೆಟ್ ಚುಕ್ಕೆಗೆ ಸಿಂಪಡಣೆ ಪ್ರಮಾಣ ಇಲ್ಲ. ಸಿಂಪಡಿಸುವ ಮೊದಲು ನಿಮ್ಮ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರವನ್ನು ಕೇಳಿ."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_target_spot",
+   "crop": "tomato",
+   "lang": "hi",
+   "title": "टारगेट धब्बा",
+   "summary": "गर्म, नम मौसम में पत्तियों और फलों पर छल्लेदार धब्बे बनाने वाला फफूंद रोग (कोरिनेस्पोरा)।",
+   "symptoms": [
+    "पत्तियों पर हल्के और गहरे छल्लों वाले भूरे धब्बे।",
+    "धब्बे मिलकर पत्तियाँ सूख जाती हैं; फल पर धँसे धब्बे दिख सकते हैं।"
+   ],
+   "cultural": [
+    "प्रभावित पत्तियाँ और तुड़ाई के बाद फसल अवशेष हटाकर नष्ट करें।",
+    "हवा का आवागमन बढ़ाएँ: अधिक दूरी, सहारा, निचली पत्तियों की छँटाई।",
+    "सिंचाई करते समय पत्तियाँ गीली न करें।"
+   ],
+   "organic": [],
+   "chemical": [],
+   "safety": [
+    "यहाँ उपयोग किए गए स्रोत में टारगेट धब्बे के लिए छिड़काव की मात्रा नहीं है। छिड़काव से पहले अपने कृषि विज्ञान केंद्र से पूछें।"
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_healthy",
+   "crop": "tomato",
+   "lang": "en",
+   "title": "Healthy leaf",
+   "summary": "No disease was found on this leaf. Keep checking the crop every few days, especially after rain.",
+   "symptoms": [
+    "Even green colour, no spots, curling or webbing."
+   ],
+   "cultural": [
+    "Check the lower leaves and the underside of leaves once or twice a week.",
+    "Remove weeds and stray tomato plants that can carry pests and disease.",
+    "Water at the base of the plant, in the morning."
+   ],
+   "organic": [],
+   "chemical": [],
+   "safety": [
+    "No spray is needed for a healthy crop."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_healthy",
+   "crop": "tomato",
+   "lang": "kn",
+   "title": "ಆರೋಗ್ಯಕರ ಎಲೆ",
+   "summary": "ಈ ಎಲೆಯಲ್ಲಿ ಯಾವುದೇ ರೋಗ ಕಂಡುಬಂದಿಲ್ಲ. ವಿಶೇಷವಾಗಿ ಮಳೆಯ ನಂತರ ಕೆಲವು ದಿನಗಳಿಗೊಮ್ಮೆ ಬೆಳೆ ಪರೀಕ್ಷಿಸುತ್ತಿರಿ.",
+   "symptoms": [
+    "ಏಕರೂಪದ ಹಸಿರು ಬಣ್ಣ, ಚುಕ್ಕೆ, ಮುದುಡು ಅಥವಾ ಬಲೆ ಇಲ್ಲ."
+   ],
+   "cultural": [
+    "ವಾರಕ್ಕೆ ಒಂದೆರಡು ಬಾರಿ ಕೆಳಗಿನ ಎಲೆಗಳು ಮತ್ತು ಎಲೆಯ ಕೆಳಭಾಗ ಪರೀಕ್ಷಿಸಿ.",
+    "ಕೀಟ ಮತ್ತು ರೋಗ ಹರಡುವ ಕಳೆಗಳು ಮತ್ತು ತಾನಾಗಿ ಬೆಳೆದ ಟೊಮೆಟೊ ಗಿಡಗಳನ್ನು ತೆಗೆಯಿರಿ.",
+    "ಬೆಳಿಗ್ಗೆ ಗಿಡದ ಬುಡಕ್ಕೆ ನೀರು ಹಾಯಿಸಿ."
+   ],
+   "organic": [],
+   "chemical": [],
+   "safety": [
+    "ಆರೋಗ್ಯಕರ ಬೆಳೆಗೆ ಸಿಂಪಡಣೆ ಅಗತ್ಯವಿಲ್ಲ."
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  },
+  {
+   "classId": "tomato_healthy",
+   "crop": "tomato",
+   "lang": "hi",
+   "title": "स्वस्थ पत्ती",
+   "summary": "इस पत्ती पर कोई रोग नहीं मिला। विशेषकर बारिश के बाद हर कुछ दिनों में फसल जाँचते रहें।",
+   "symptoms": [
+    "एक समान हरा रंग, कोई धब्बा, मरोड़ या जाला नहीं।"
+   ],
+   "cultural": [
+    "सप्ताह में एक-दो बार निचली पत्तियाँ और पत्तियों की निचली सतह जाँचें।",
+    "कीट और रोग फैलाने वाले खरपतवार और अपने आप उगे टमाटर के पौधे हटाएँ।",
+    "सुबह पौधे की जड़ के पास पानी दें।"
+   ],
+   "organic": [],
+   "chemical": [],
+   "safety": [
+    "स्वस्थ फसल के लिए छिड़काव की ज़रूरत नहीं है।"
+   ],
+   "sourceTitle": "NIPHM / Govt. of India: AESA based IPM package for Tomato",
+   "sourceUrl": "https://niphm.gov.in/IPMPackages/Tomato.pdf",
+   "checkedOn": "2026-11-28",
+   "reviewed": false
+  }
+ ]
+}

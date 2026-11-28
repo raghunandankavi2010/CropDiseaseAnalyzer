@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 style="margin-top:0">{{ "Waiting for review" if status == "new" else "Reviewed" }}</h1>
+<p>
+  <a class="pill {{ 'on' if status == 'new' }}" href="/portal?status=new">New ({{ counts.get('new', 0) }})</a>
+  <a class="pill {{ 'on' if status == 'reviewed' }}" href="/portal?status=reviewed">Reviewed ({{ counts.get('reviewed', 0) }})</a>
+</p>
+{% if not cases %}
+  <p class="muted">Nothing here. Phones send photos they are unsure about; they'll appear here.</p>
+{% else %}
+<table>
+  <thead><tr><th>Photo</th><th>Model's guess</th><th>Crop</th><th>{{ "Received" if status == "new" else "Expert label" }}</th><th></th></tr></thead>
+  <tbody>
+  {% for c in cases %}
+    {% set top = c.top[0] if c.top else {} %}
+    <tr>
+      <td><a href="/portal/cases/{{ c.id }}"><img class="thumb" src="/portal/images/{{ c.id }}" alt="Leaf photo" loading="lazy"></a></td>
+      <td>{{ top.get('label', '?') }} <span class="muted">{{ '%.0f' % (top.get('confidence', 0) * 100) }}%</span></td>
+      <td>{{ c.crop }}</td>
+      <td>{% if status == "new" %}{{ c.created_at.strftime('%d %b %H:%M') }}{% else %}{{ c.expert_label }}{% endif %}</td>
+      <td><a href="/portal/cases/{{ c.id }}">{{ "Review" if status == "new" else "Open" }}</a></td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+{% endblock %}

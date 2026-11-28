@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}CropTriage experts{% endblock %}</title>
+  <style>
+    :root { --leaf:#2e6b30; --ink:#1a1c18; --muted:#5d6158; --line:#dfe4d8; --bg:#fbfdf6; --warn:#8a5100; --card:#fff; }
+    @media (prefers-color-scheme: dark) { :root { --leaf:#98d590; --ink:#e2e3dc; --muted:#a9ada3; --line:#3a3e37; --bg:#1a1c18; --warn:#ffb95c; --card:#23261f; } }
+    * { box-sizing: border-box; }
+    body { margin:0; font:16px/1.5 system-ui, sans-serif; color:var(--ink); background:var(--bg); }
+    header { display:flex; gap:16px; align-items:center; padding:12px 20px; border-bottom:1px solid var(--line); }
+    header a.brand { font-weight:700; color:var(--leaf); text-decoration:none; }
+    header nav { display:flex; gap:12px; margin-left:auto; align-items:center; }
+    main { max-width:1100px; margin:0 auto; padding:20px; }
+    a { color:var(--leaf); }
+    table { width:100%; border-collapse:collapse; }
+    th, td { text-align:left; padding:8px; border-bottom:1px solid var(--line); vertical-align:middle; }
+    th { color:var(--muted); font-weight:600; font-size:14px; }
+    img.thumb { width:72px; height:72px; object-fit:cover; border-radius:8px; }
+    .pill { display:inline-block; padding:2px 10px; border-radius:999px; font-size:13px; border:1px solid var(--line); }
+    .pill.on { background:var(--leaf); color:var(--bg); border-color:var(--leaf); }
+    .grid { display:grid; grid-template-columns: minmax(0,3fr) minmax(0,2fr); gap:24px; }
+    @media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
+    .photo { width:100%; border-radius:12px; }
+    label { display:block; font-weight:600; margin:12px 0 4px; }
+    select, textarea, input[type=email], input[type=password], input[type=text] { width:100%; padding:10px; border:1px solid var(--line); border-radius:8px; font:inherit; background:var(--bg); color:var(--ink); }
+    button { background:var(--leaf); color:var(--bg); border:0; border-radius:8px; padding:10px 18px; font:inherit; font-weight:600; cursor:pointer; }
+    button.link { background:none; color:var(--leaf); padding:0; font-weight:400; }
+    .muted { color:var(--muted); font-size:14px; }
+    .error { color:#b3261e; }
+    .bar { height:8px; background:var(--line); border-radius:4px; overflow:hidden; }
+    .bar > span { display:block; height:100%; background:var(--warn); }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/portal">CropTriage · Expert portal</a>
+    {% if me %}
+    <nav>
+      {% if me.is_admin %}<a href="/portal/reviewers">Reviewers</a><a href="/portal/export.zip">Export training data</a>{% endif %}
+      <span class="muted">{{ me.email }}</span>
+      <form method="post" action="/portal/logout"><button class="link" type="submit">Sign out</button></form>
+    </nav>
+    {% endif %}
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+</body>
+</html>
