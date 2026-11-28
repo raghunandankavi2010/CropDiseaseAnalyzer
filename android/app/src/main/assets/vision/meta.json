@@ -1,5 +1,5 @@
 {
-  "version": "tomato-mnv3l-v1",
+  "version": "tomato-mnv3l-v2",
   "crop": "tomato",
   "inputSize": 224,
   "labels": [
@@ -15,7 +15,7 @@
     "tomato_yellow_leaf_curl_virus",
     "unknown"
   ],
-  "temperature": 1.541,
-  "threshold": 0.75,
+  "temperature": 1.35,
+  "threshold": 0.94,
   "inputRange": "0_255"
 }

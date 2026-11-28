@@ -172,42 +172,57 @@ Settings → Check for updates.
 
 ## ML pipeline
 
-`ml/` trains MobileNetV3-Large (ImageNet weights) on the PlantVillage tomato classes plus an
-`unknown` class. It runs on a CPU-only machine. Data, models and reports stay outside git, in
-`~/MachineLearning/CropTriage` (override with `CT_ROOT`).
+`ml/` trains MobileNetV3-Large (ImageNet weights) on 10 tomato classes plus an `unknown` class. It runs
+on a CPU-only machine. Data, models and reports stay outside git, in `~/MachineLearning/CropTriage`
+(override with `CT_ROOT`).
 
 ```bash
-ml/setup_env.sh        # conda env (Python 3.11, TensorFlow CPU) + PlantVillage via TFDS (~830 MB)
-ml/run_pipeline.sh     # cache → dirty sets → train → export FP32/INT8 → calibrate → evaluate → copy into the app
+ml/setup_env.sh        # conda env (Python 3.11, TensorFlow CPU) + PlantVillage via TFDS (~830 MB) + PlantDoc tomato (~460 MB)
+ml/run_pipeline.sh     # cache → dirty + field sets → train → export FP32/INT8 → calibrate → evaluate → copy into the app
+RETRAIN=1 ml/run_pipeline.sh --head-epochs 0 --ft-epochs 5 --init v1/models/leaf_classifier.keras   # how v2 was trained
 ```
 
 | Step | Detail |
 | --- | --- |
-| Data | 10 tomato classes from PlantVillage. `unknown` = every 10th leaf of the other 28 PlantVillage classes plus generated non-leaf scenes (soil, sky, hands, noise). Fixed 70/15/15 split. |
-| Dirty sets | Field-style corruptions (motion blur, defocus, glare, harsh shadow, low light, noise, heavy JPEG, soil clutter). A *dirty validation* set picks the threshold; the frozen **golden** set (275 images, 25 per class) is only ever measured. |
-| Training | Frozen backbone for 3 epochs, then the last 40 layers fine-tuned at 1e-4 with BatchNorm frozen. Class weights for imbalance. |
-| Export | FP32, dynamic-range INT8 (shipped) and full-integer INT8 PTQ (300 stratified calibration images), all with float input and output. |
-| Calibration | Temperature fitted by NLL on clean + dirty validation; ECE reported before and after. |
-| Threshold | The lowest threshold (≥ 0.5) whose answered-accuracy on dirty validation is ≥ 95%. |
+| Lab data | [PlantVillage](https://github.com/spMohanty/PlantVillage-Dataset) tomato. `unknown` = every 10th leaf of the other 28 PlantVillage classes plus generated non-leaf scenes (soil, sky, hands, noise). Fixed 70/15/15 split. |
+| Field data | [PlantDoc](https://github.com/pratikkayal/PlantDoc-Dataset) tomato photos taken in real fields (CC BY 4.0, Singh et al. 2020). Its own train/test lists share near-duplicates, so both are pooled, de-duplicated by image hash and re-split by that hash: 432 train, 86 validation, 215 test. PlantDoc has no target spot and 2 spider-mite photos. |
+| Damage | Field-style corruptions (motion blur, defocus, glare, harsh shadow, low light, noise, heavy JPEG, soil clutter). Training sees a corrupted copy of each lab photo half the time. A *dirty validation* set helps pick the threshold; the frozen **golden** set (275 images) is only ever measured. |
+| Training | v1: frozen backbone 3 epochs, then the last 40 layers at 1e-4 with BatchNorm frozen. v2 starts from v1 and fine-tunes 5 epochs on lab + damaged lab + field photos (field repeated 6×). Class weights for imbalance; early stopping watches clean + damaged + field validation. |
+| Export | FP32, dynamic-range INT8 (shipped) and full-integer INT8 PTQ, all with float input and output. |
+| Calibration | Temperature fitted by NLL on clean + damaged + field validation. |
+| Threshold | The lowest threshold (≥ 0.5) at which damaged validation **and** field validation *each* reach 95% answered accuracy. |
 
 ### Results
 
-Measured by `ml/src/evaluate.py` (full report: [`ml/results/report.md`](ml/results/report.md), plots: [`ml/notebooks/evaluation.ipynb`](ml/notebooks/evaluation.ipynb)).
-"Dirty" means the frozen 275-image golden set. The test and golden sets were never used to choose anything.
+Measured by `ml/src/evaluate.py` (full report: [`ml/results/report.md`](ml/results/report.md)). Test, golden
+and field test sets were never used to choose anything. **Real field photos are the honest number**: v2
+trains on the same corruption code that made the golden set, so golden scores flatter it.
 
-| Model | Size | Runs on XNNPACK | Macro F1 clean | Macro F1 dirty | ECE dirty (raw → calibrated) | Threshold | Answered on phone (dirty) | Accuracy of those answers |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FP32 | 11.96 MB | yes | 0.955 | 0.679 | 0.190 → 0.126 | 0.78 | 37.8% | 96.2% |
-| **Dynamic-range INT8 (shipped)** | **3.32 MB** | yes | **0.947** | **0.643** | 0.203 → 0.127 | **0.75** | **39.6%** | **95.4%** |
-| Full INT8 PTQ | 3.53 MB | **no** | 0.306 | 0.121 | 0.761 → 0.316 | n/a | 0% | n/a |
+| Set | Model | Macro F1 | Answered on phone | Accuracy when answered | Wrong answer, no expert |
+| --- | --- | --- | --- | --- | --- |
+| Clean lab photos | v1 | 0.947 | 67.9% | 99.4% | 0.4% |
+| | **v2 (shipped)** | **0.970** | 69.2% | 99.7% | 0.2% |
+| Synthetic field damage (golden) | v1 | 0.643 | 39.6% | 95.4% | 1.8% |
+| | **v2** | **0.886** | 49.8% | 99.3% | 0.4% |
+| **Real field photos** (PlantDoc, 215) | v1 | 0.134 | 26.0% | 48.2% | 13.5% |
+| | **v2** | **0.428** | 31.2% | 71.6% | **8.8%** |
+
+Shipped variant comparison (v2):
+
+| Model | Size | Runs on XNNPACK | Macro F1 clean | Macro F1 golden | Threshold |
+| --- | --- | --- | --- | --- | --- |
+| FP32 | 11.96 MB | yes | 0.975 | 0.883 | 0.98 |
+| **Dynamic-range INT8 (shipped)** | **3.32 MB** | yes | **0.970** | **0.886** | **0.94** |
+| Full INT8 PTQ | 3.53 MB | **no** | 0.573 | 0.438 | n/a |
 
 What the numbers say:
 
-- **Quantization:** dynamic-range INT8 is 72% smaller than FP32 for a 0.8-point F1 drop on clean photos and 3.6 points on dirty ones. Full-integer PTQ wrecked MobileNetV3, which is known to be sensitive to it through its hard-swish activations and squeeze-excite blocks: F1 fell to 0.31. LiteRT 2.4.1's XNNPACK delegate also refuses that graph. It was measured, and not shipped.
-- **Lab → field gap:** F1 falls from 0.95 to 0.64 on field-style photos. Motion blur is the worst case (17% accuracy, versus 88% under harsh shadow), which is why the camera blocks blurry shots before the model ever sees them.
-- **Calibration:** a temperature fitted on clean photos alone (T≈0.97) left the model overconfident on field photos. Fitting it on clean + dirty validation (T=1.54) cut calibration error by 37%.
-- **Triage:** at the chosen threshold, 4 in 10 field-style photos are answered on the phone with 95% accuracy. The other 6 go to an expert rather than getting a confident wrong answer.
-- **Phone latency, memory and battery** are recorded in-app (Settings → Benchmarks) on the target device. Desktop CPU numbers are not representative.
+- **v1 was unsafe in real fields.** Lab F1 0.95 became 0.13 on real farm photos, and 1 photo in 7 got a confident wrong answer. A clean test score said nothing about this; only a real field test set showed it.
+- **v2 roughly triples real-field F1** by training on damaged and real field photos, and cuts confident wrong answers from 13.5% to 8.8%. That is still too high to trust: the 86-photo field validation set suggested ~95% answered accuracy at the chosen threshold, the 215-photo test gave 72%. More field data and expert verdicts from the app are the fix.
+- **Threshold selection matters.** Pooling the 650 synthetic and 86 real validation photos put the threshold at 0.82, where real photos were answered wrongly 18% of the time. Requiring each set to pass on its own moved it to 0.94.
+- **Quantization:** dynamic-range INT8 is 72% smaller than FP32 at the same accuracy. Full-integer PTQ wrecks MobileNetV3 (hard-swish and squeeze-excite are sensitive to it) and LiteRT 2.4.1's XNNPACK delegate refuses the graph, so it was measured and not shipped.
+- **Motion blur** is still the worst damage (77% on golden, up from 17% in v1), which is why the camera blocks blurry shots before the model sees them.
+- **Phone latency, memory and battery** are recorded in-app (Settings → Benchmarks). Desktop CPU numbers are not representative.
 
 ## Treatment knowledge base
 
@@ -224,10 +239,10 @@ anyone relies on this in the field.
 
 ## Known limits
 
-- **Lab-to-field gap.** Training photos are PlantVillage lab shots. The dirty set simulates field conditions but is not a substitute for real farm photos; expect real-world accuracy below the golden-set numbers. The expert loop exists to close this gap.
+- **Lab-to-field gap.** On real field photos v2 still answers wrongly without an expert 8.8% of the time, and the field test is only 215 photos. Target spot and spider mites have almost no field photos. The expert loop exists to collect the data that closes this gap.
 - **One crop.** Only tomato. Paddy (Paddy Doctor dataset) needs a Kaggle account and is the next addition.
 - **Language model quality.** A 1.7B model writes weak Kannada and Hindi, which is why the cards are pre-translated and the assistant is optional.
-- **Licences.** Check the PlantVillage licence before redistributing the trained model.
+- **Licences.** PlantDoc is CC BY 4.0 (credit: Singh et al., "PlantDoc: A Dataset for Visual Plant Disease Detection", CoDS-COMAD 2020). Check the PlantVillage licence before redistributing the trained model.
 
 ## Design decisions changed from the original plan
 

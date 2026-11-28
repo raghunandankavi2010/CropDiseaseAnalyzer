@@ -85,6 +85,12 @@ def coverage_curve(p, y):
     return rows
 
 
+def strictest(*curves):
+    """Per threshold: the lowest answered accuracy and lowest coverage of the given curves."""
+    return [{"threshold": rows[0]["threshold"], "coverage": min(r["coverage"] for r in rows),
+             "answered_accuracy": min(r["answered_accuracy"] for r in rows)} for rows in zip(*curves)]
+
+
 def pick_threshold(curve):
     ok = [r for r in curve if r["answered_accuracy"] >= TARGET_ANSWERED_ACCURACY and r["threshold"] >= MIN_THRESHOLD]
     return max(ok, key=lambda r: (r["coverage"], -r["threshold"]))["threshold"] if ok else 0.99
@@ -132,7 +138,9 @@ def main():
         # A temperature fitted on clean lab photos alone stays overconfident on field photos (distribution
         # shift), which is exactly when the threshold matters. The threshold is chosen on field-like photos only.
         T = fit_temperature(np.concatenate([zva, zdv, zfv]), np.concatenate([yva, ydv, yfv]))
-        curve = coverage_curve(softmax(np.concatenate([zdv, zfv]), T), np.concatenate([ydv, yfv]))
+        # Each set must hit the target on its own: pooled, the 650 synthetic photos outvote the 86 real ones and
+        # the cutoff lands where real field photos are answered wrongly 1 time in 4.
+        curve = strictest(coverage_curve(softmax(zdv, T), ydv), coverage_curve(softmax(zfv, T), yfv))
         thr = pick_threshold(curve)
         zte, ms = logits_of(path, xte)
         zg, _ = logits_of(path, xg)
@@ -189,8 +197,8 @@ def write_markdown(r):
     lines = [
         f"# Evaluation report: {r['model_version']}",
         "",
-        "Temperature fitted on clean + dirty + field validation; threshold picked on dirty + field validation "
-        f"(answered accuracy >= {TARGET_ANSWERED_ACCURACY:.0%}). Test, golden and field test sets were never used for a decision.",
+        "Temperature fitted on clean + dirty + field validation; threshold picked so dirty and field validation each reach "
+        f"answered accuracy >= {TARGET_ANSWERED_ACCURACY:.0%}. Test, golden and field test sets were never used for a decision.",
         "",
         *previous_table(r, pct),
         "",
