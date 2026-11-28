@@ -1,17 +1,23 @@
-# Android
+# Android & IDE
 **/.gradle/
 **/.kotlin/
 android/**/build/
 android/local.properties
 android/.idea/
+.idea/
 *.iml
-# Python
+
+# Python & ML
 __pycache__/
 *.pyc
 .venv/
 backend/data/
 .pytest_cache/
-# Secrets
+ml/models/
+ml/cache/
+ml/results/
+
+# Secrets & Generated
 .env
 *.jks
 kb/kb.json
