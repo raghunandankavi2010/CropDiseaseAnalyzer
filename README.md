@@ -47,6 +47,38 @@ kb/        Treatment cards (source of truth) and the builder that produces kb.js
 render.yaml  One-click free deployment of the backend on Render
 ```
 
+## Quick start: backend on your PC, app on a real phone
+
+Needs Docker, Android Studio and a phone with USB or wireless debugging on (`adb devices` lists it).
+
+1. Start the backend:
+   ```bash
+   cd backend && docker compose up -d --build
+   curl localhost:8000/health        # {"ok":true}
+   ```
+2. Let the phone reach port 8000 on your PC through adb (works over USB and wireless debugging):
+   ```bash
+   adb reverse tcp:8000 tcp:8000
+   ```
+   Run it again whenever the phone reconnects. `adb reverse --list` shows whether it is active.
+3. Point the dev build at that port. Add this line to `~/.gradle/gradle.properties` (your user file, not the repo's):
+   ```
+   apiUrlDev=http://localhost:8000/
+   ```
+   Without it the dev build uses `10.0.2.2`, which only works on the emulator. Instead of `adb reverse`
+   you can use `http://<your-pc-lan-ip>:8000/` if the phone is on the same Wi-Fi.
+4. Open `android/` in Android Studio, Gradle sync, pick the `devDebug` build variant, pick the phone, Run.
+   Use **Running Devices** to mirror the phone's screen.
+5. Open the expert portal at <http://localhost:8000/portal> and sign in with `admin@example.org` /
+   `change-me-please` (set in `backend/docker-compose.yml`).
+
+To try the full loop: scan a leaf the model is unsure about (it queues for an expert on its own), or on
+a confident result tap **Doesn't look right? Ask an expert**. The case appears in the portal queue; give it a verdict there and the phone gets a notification with the answer.
+Scanning itself needs no backend. "Ask more" stays unavailable locally until a language model is
+published (see [Publish a new model](#publish-a-new-model-or-knowledge-base)).
+
+Stop the backend with `docker compose down` (add `-v` to also delete the database).
+
 ## Android app
 
 **Stack:** Kotlin, Jetpack Compose (Material 3), Navigation 3, Hilt, Room, DataStore, WorkManager,
