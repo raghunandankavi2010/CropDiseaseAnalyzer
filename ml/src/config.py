@@ -16,7 +16,7 @@ SEED = 1234
 IMG_SIZE = 224
 BATCH = 32
 CROP = "tomato"
-MODEL_VERSION = "tomato-mnv3l-v1"
+MODEL_VERSION = "tomato-mnv3l-v2"
 
 # PlantVillage label -> app class id. Order here is the model's output order.
 TOMATO = {
@@ -30,6 +30,20 @@ TOMATO = {
     "Tomato___Target_Spot": "tomato_target_spot",
     "Tomato___Tomato_mosaic_virus": "tomato_mosaic_virus",
     "Tomato___Tomato_Yellow_Leaf_Curl_Virus": "tomato_yellow_leaf_curl_virus",
+}
+# PlantDoc (CC BY 4.0, github.com/pratikkayal/PlantDoc-Dataset): real field photos. It has no target spot
+# and only 2 spider-mite photos, so those two classes still rely on PlantVillage.
+PLANTDOC_DIR = DATA_DIR / "plantdoc"
+PLANTDOC = {
+    "Tomato leaf bacterial spot": "tomato_bacterial_spot",
+    "Tomato Early blight leaf": "tomato_early_blight",
+    "Tomato leaf": "tomato_healthy",
+    "Tomato leaf late blight": "tomato_late_blight",
+    "Tomato mold leaf": "tomato_leaf_mold",
+    "Tomato Septoria leaf spot": "tomato_septoria_leaf_spot",
+    "Tomato two spotted spider mites leaf": "tomato_spider_mites",
+    "Tomato leaf mosaic virus": "tomato_mosaic_virus",
+    "Tomato leaf yellow virus": "tomato_yellow_leaf_curl_virus",
 }
 UNKNOWN = "unknown"
 CLASSES = list(TOMATO.values()) + [UNKNOWN]

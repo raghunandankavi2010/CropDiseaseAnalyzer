@@ -1,7 +1,8 @@
 """Evaluates FP32, dynamic-range INT8 and full INT8; fits the temperature, picks the threshold, writes the report and meta.json.
 
-Decisions use validation data only: temperature on clean + dirty val, threshold on the dirty val set. The
-golden set (eval/golden) and the clean test split are only measured, never tuned on.
+Decisions use validation data only: temperature on clean + dirty + field val, threshold on dirty + field val. The
+golden set, the clean test split and the PlantDoc field test split are only measured, never tuned on. The
+previous model (ROOT/v1) is scored on the same sets with its own temperature and threshold.
 """
 import json
 import time
@@ -9,7 +10,7 @@ import numpy as np
 from ai_edge_litert.interpreter import Interpreter, OpResolverType
 from sklearn.metrics import confusion_matrix, f1_score
 from config import (CACHE_DIR, CLASSES, CROP, EVAL_DIR, EXPORT_DIR, IMG_SIZE, MIN_THRESHOLD, MODEL_VERSION,
-                    TARGET_ANSWERED_ACCURACY, UNKNOWN)
+                    ROOT, TARGET_ANSWERED_ACCURACY, UNKNOWN)
 from data import load
 from golden import load_golden
 
@@ -93,8 +94,10 @@ def scores(p, y, threshold):
     pred = p.argmax(1)
     a = answered(p, threshold)
     return {
+        "n": int(len(y)),
         "accuracy": float((pred == y).mean()),
-        "macro_f1": float(f1_score(y, pred, average="macro")),
+        "macro_f1": float(f1_score(y, pred, labels=np.unique(y), average="macro")),  # classes present in this set
+        "confident_wrong": float((a & (pred != y)).mean()),  # share of all photos given a wrong answer with no expert
         "ece": ece(p, y),
         "coverage": float(a.mean()),
         "answered_accuracy": float((pred[a] == y[a]).mean()) if a.any() else None,
@@ -106,16 +109,30 @@ def main():
     xte, yte = load("test")
     xdv, ydv = np.load(CACHE_DIR / "dirtyval_x.npy"), np.load(CACHE_DIR / "dirtyval_y.npy")
     xg, yg, kinds = load_golden()
+    xfv, yfv = np.load(CACHE_DIR / "field_val_x.npy"), np.load(CACHE_DIR / "field_val_y.npy")
+    xft, yft = np.load(CACHE_DIR / "field_test_x.npy"), np.load(CACHE_DIR / "field_test_y.npy")
     report = {"model_version": MODEL_VERSION, "classes": CLASSES, "variants": {}}
+
+    prev = ROOT / "v1" / "export"
+    if (prev / "meta.json").exists():
+        pm = json.loads((prev / "meta.json").read_text())
+        path = prev / "model_dynamic.tflite"
+        T, thr = pm["temperature"], pm["threshold"]
+        report["previous"] = {"version": pm["version"], "temperature": T, "threshold": thr,
+                              "clean_test": scores(softmax(logits_of(path, xte)[0], T), yte, thr),
+                              "golden_dirty": scores(softmax(logits_of(path, xg)[0], T), yg, thr),
+                              "field_test": scores(softmax(logits_of(path, xft)[0], T), yft, thr)}
+        print("previous", json.dumps(report["previous"], indent=1))
 
     for name in ("fp32", "dynamic", "int8"):
         path = EXPORT_DIR / f"model_{name}.tflite"
         zva, _ = logits_of(path, xva)
         zdv, _ = logits_of(path, xdv)
-        # Fit on clean + dirty validation: a temperature fitted on clean lab photos alone stays overconfident
-        # on field-like photos (distribution shift), which is exactly when the threshold matters.
-        T = fit_temperature(np.concatenate([zva, zdv]), np.concatenate([yva, ydv]))
-        curve = coverage_curve(softmax(zdv, T), ydv)
+        zfv, _ = logits_of(path, xfv)
+        # A temperature fitted on clean lab photos alone stays overconfident on field photos (distribution
+        # shift), which is exactly when the threshold matters. The threshold is chosen on field-like photos only.
+        T = fit_temperature(np.concatenate([zva, zdv, zfv]), np.concatenate([yva, ydv, yfv]))
+        curve = coverage_curve(softmax(np.concatenate([zdv, zfv]), T), np.concatenate([ydv, yfv]))
         thr = pick_threshold(curve)
         zte, ms = logits_of(path, xte)
         zg, _ = logits_of(path, xg)
@@ -129,6 +146,7 @@ def main():
             "clean_test_uncalibrated_ece": ece(softmax(zte), yte),
             "golden_dirty": scores(softmax(zg, T), yg, thr),
             "golden_dirty_uncalibrated_ece": ece(softmax(zg), yg),
+            "field_test": scores(softmax(logits_of(path, xft)[0], T), yft, thr),
             "dirty_val_curve": curve,
         }
         pg = softmax(zg, T)
@@ -140,7 +158,7 @@ def main():
             v["golden_failures"] = [{"index": int(i), "true": CLASSES[yg[i]], "pred": CLASSES[pg[i].argmax()],
                                      "confidence": round(float(pg[i].max()), 3), "corruption": kinds[i]} for i in wrong]
         report["variants"][name] = v
-        print(name, json.dumps({k: v[k] for k in ("size_mb", "temperature", "threshold", "clean_test", "golden_dirty")}, indent=1))
+        print(name, json.dumps({k: v[k] for k in ("size_mb", "temperature", "threshold", "clean_test", "golden_dirty", "field_test")}, indent=1))
 
     EVAL_DIR.mkdir(exist_ok=True)
     (EVAL_DIR / "report.json").write_text(json.dumps(report, indent=2))
@@ -151,14 +169,30 @@ def main():
     write_markdown(report)
 
 
+def previous_table(r, pct):
+    if "previous" not in r:
+        return []
+    cur = r["variants"][SHIPPED]
+    rows = ["## Previous vs this model (shipped variant, each with its own temperature and threshold)", "",
+            "| Set | Model | Macro F1 | Answered on phone | Accuracy when answered | Wrong with no expert |",
+            "| --- | --- | --- | --- | --- | --- |"]
+    for key, label in (("clean_test", "Clean lab photos"), ("golden_dirty", "Synthetic field damage (golden)"),
+                       ("field_test", f"Real field photos (PlantDoc, n={cur['field_test']['n']})")):
+        for name, m in ((r["previous"]["version"], r["previous"][key]), (r["model_version"], cur[key])):
+            rows.append(f"| {label} | {name} | {m['macro_f1']:.3f} | {pct(m['coverage'])} | {pct(m['answered_accuracy'])} | {pct(m['confident_wrong'])} |")
+    return rows
+
+
 def write_markdown(r):
     f, i = r["variants"]["fp32"], r["variants"][SHIPPED]
     pct = lambda v: "n/a" if v is None else f"{v * 100:.1f}%"
     lines = [
         f"# Evaluation report: {r['model_version']}",
         "",
-        "Temperature fitted on clean + dirty validation; threshold picked on the dirty validation set "
-        f"(answered accuracy >= {TARGET_ANSWERED_ACCURACY:.0%}). Test and golden sets were never used for a decision.",
+        "Temperature fitted on clean + dirty + field validation; threshold picked on dirty + field validation "
+        f"(answered accuracy >= {TARGET_ANSWERED_ACCURACY:.0%}). Test, golden and field test sets were never used for a decision.",
+        "",
+        *previous_table(r, pct),
         "",
         "| Model | Size (MB) | Runs on XNNPACK | Macro F1 clean | Macro F1 dirty | ECE dirty (raw -> calibrated) | Threshold | Coverage dirty | Answered accuracy dirty | Desktop CPU (ms) |",
         "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
@@ -177,7 +211,8 @@ def write_markdown(r):
     lines += ["", "## Shipped model: failures (first 10, golden set)", "", "| # | True | Predicted | Confidence | Corruption |", "| --- | --- | --- | --- | --- |"]
     lines += [f"| {x['index']} | {x['true']} | {x['pred']} | {x['confidence']} | {x['corruption']} |" for x in i["golden_failures"]]
     lines += ["", "## Limits", "",
-              "- All images are PlantVillage lab photos; the dirty set adds synthetic corruptions, not real field photos.",
+              "- Training now uses the same corruption code as the golden set, so golden scores flatter v2; the PlantDoc field test is the honest number.",
+              "- The field test is small (about 215 photos) and has no target spot and 1 spider-mite photo.",
               "- PlantVillage has several photos per physical leaf, so clean test scores are optimistic.",
               "- 'unknown' = other crops' leaves + generated non-leaf scenes; real-world negatives will differ."]
     (EVAL_DIR / "report.md").write_text("\n".join(lines) + "\n")
